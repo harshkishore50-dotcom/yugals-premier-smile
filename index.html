@@ -1,0 +1,2737 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Yugal's Premier Smile Dental Clinic | Best Dentist in Ranchi</title>
+<meta name="description" content="Yugal's Premier Smile Dental Clinic in Ranchi led by Dr. Chinmoy Anand (BDS). Painless root canal, dental implants, teeth whitening, orthodontics & kids dentistry near Kathal More Road."/>
+<meta property="og:title" content="Yugal's Premier Smile Dental Clinic | Ranchi"/>
+<meta property="og:description" content="Advanced Care, Gentle Touch — Painless dental care, implants, whitening, and family dentistry in Ranchi."/>
+<meta property="og:type" content="website"/>
+<meta name="theme-color" content="#1B6B6B" id="meta-theme-color"/>
+<script>
+  try {
+    if (localStorage.getItem('yps-theme') === 'dark') {
+      document.documentElement.setAttribute('data-theme', 'dark');
+    }
+  } catch (_) {}
+</script>
+<link rel="icon" type="image/png" href="https://harshkishore50-dot-com.github.io/yugals-premier-smile/Picture/logo.png"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&display=swap" rel="stylesheet"/>
+<style>
+  :root {
+    --cream: #FAF8F3;
+    --ivory: #F4F0E6;
+    --surface: #FFFFFF;
+    --gold: #C9A84C;
+    --gold-light: #E8D49A;
+    --gold-dark: #8B6914;
+    --teal: #1B6B6B;
+    --teal-deep: #0F4A4A;
+    --teal-light: #2D9B9B;
+    --teal-pale: #E8F4F4;
+    --charcoal: #2C2C2A;
+    --warm-gray: #6B6661;
+    --white: #FFFFFF;
+    --border-subtle: rgba(44,44,42,0.08);
+    --shadow: rgba(44,44,42,0.08);
+    --shadow-strong: rgba(44,44,42,0.16);
+    --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  [data-theme="dark"] {
+    --cream: #101515;
+    --ivory: #161D1D;
+    --surface: #1B2323;
+    --gold: #D4B258;
+    --gold-light: #E8D49A;
+    --gold-dark: #E6C76B;
+    --teal: #238383;
+    --teal-deep: #0D3A3A;
+    --teal-light: #35A6A6;
+    --teal-pale: rgba(53, 166, 166, 0.16);
+    --charcoal: #F2EFE8;
+    --warm-gray: #A6A098;
+    --border-subtle: rgba(255,255,255,0.1);
+    --shadow: rgba(0,0,0,0.36);
+    --shadow-strong: rgba(0,0,0,0.56);
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--charcoal);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    transition: background-color 0.35s ease, color 0.35s ease;
+  }
+
+  /* ─── CURSOR (DESKTOP POINTER ONLY) ─── */
+  .cursor, .cursor-ring { display: none; }
+  @media (hover: hover) and (pointer: fine) {
+    .cursor {
+      display: block;
+      width: 10px; height: 10px;
+      background: var(--gold);
+      border-radius: 50%;
+      position: fixed;
+      top: -20px; left: -20px;
+      pointer-events: none;
+      z-index: 9999;
+      transition: transform 0.15s ease, width 0.25s ease, height 0.25s ease, opacity 0.2s ease;
+      mix-blend-mode: multiply;
+    }
+    [data-theme="dark"] .cursor { mix-blend-mode: normal; opacity: 0.85; }
+    .cursor-ring {
+      display: block;
+      width: 34px; height: 34px;
+      border: 1.5px solid var(--gold);
+      border-radius: 50%;
+      position: fixed;
+      top: -40px; left: -40px;
+      pointer-events: none;
+      z-index: 9998;
+      transition: width 0.25s ease, height 0.25s ease, opacity 0.25s ease, border-color 0.25s ease;
+      opacity: 0.45;
+    }
+    .cursor.active { width: 18px; height: 18px; }
+    .cursor-ring.active { width: 48px; height: 48px; opacity: 0.75; border-color: var(--teal); }
+  }
+
+  /* ─── SCROLL PROGRESS ─── */
+  #progress-bar {
+    position: fixed;
+    top: 0; left: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--teal), var(--gold));
+    width: 0%;
+    z-index: 9999;
+    transition: width 0.08s linear;
+  }
+
+  /* ─── NAV ─── */
+  nav {
+    position: fixed; top: 0; width: 100%; z-index: 1000;
+    padding: 1.15rem 3.5rem;
+    display: flex; align-items: center; justify-content: space-between;
+    transition: background 0.4s var(--ease-out-expo), padding 0.4s var(--ease-out-expo), box-shadow 0.4s ease;
+  }
+  nav.scrolled {
+    background: rgba(250,248,243,0.92);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    box-shadow: 0 4px 30px var(--shadow);
+    padding: 0.75rem 3.5rem;
+  }
+  [data-theme="dark"] nav.scrolled {
+    background: rgba(16,21,21,0.9);
+    border-bottom: 1px solid var(--border-subtle);
+  }
+  .nav-logo {
+    display: flex; align-items: center; gap: 11px;
+    text-decoration: none;
+  }
+  .nav-logo img { height: 38px; width: 38px; object-fit: contain; }
+  .nav-logo-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: var(--charcoal);
+    line-height: 1.15;
+  }
+  .nav-logo-text span {
+    display: block;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.62rem;
+    font-weight: 400;
+    letter-spacing: 0.14em;
+    color: var(--warm-gray);
+    text-transform: uppercase;
+    margin-top: 2px;
+  }
+  .nav-links { display: flex; gap: 2rem; list-style: none; align-items: center; }
+  .nav-links a, .nav-links button.nav-link-btn {
+    text-decoration: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 0.78rem;
+    font-weight: 500;
+    letter-spacing: 0.09em;
+    color: var(--charcoal);
+    text-transform: uppercase;
+    position: relative;
+    transition: color 0.3s;
+  }
+  .nav-links a::after, .nav-links button.nav-link-btn::after {
+    content: '';
+    position: absolute;
+    bottom: -4px; left: 0;
+    width: 0; height: 1.5px;
+    background: var(--gold);
+    transition: width 0.3s var(--ease-out-expo);
+  }
+  .nav-links a:hover, .nav-links button.nav-link-btn:hover { color: var(--gold-dark); }
+  .nav-links a:hover::after, .nav-links button.nav-link-btn:hover::after { width: 100%; }
+  .nav-ai-pill {
+    display: inline-flex; align-items: center; gap: 6px;
+    background: var(--teal-pale) !important;
+    color: var(--teal) !important;
+    padding: 0.5rem 1rem;
+    border-radius: 100px;
+    border: 1px solid rgba(27,107,107,0.18) !important;
+    font-size: 0.76rem !important;
+    transition: all 0.25s ease !important;
+  }
+  .nav-ai-pill:hover {
+    background: var(--teal) !important;
+    color: var(--white) !important;
+    transform: translateY(-1px);
+  }
+  .nav-ai-pill::after { display: none !important; }
+  .nav-cta {
+    background: var(--teal) !important;
+    color: var(--white) !important;
+    padding: 0.62rem 1.4rem;
+    border-radius: 100px;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 0.78rem;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    transition: background 0.3s, transform 0.25s, box-shadow 0.3s !important;
+    box-shadow: 0 4px 14px rgba(27,107,107,0.22);
+  }
+  .nav-cta:hover {
+    background: var(--teal-light) !important;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 20px rgba(27,107,107,0.3);
+  }
+  .nav-cta::after { display: none !important; }
+
+  .nav-right {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+  }
+
+  /* Dark Mode Slider */
+  .theme-switch {
+    position: relative;
+    width: 54px;
+    height: 28px;
+    border-radius: 100px;
+    border: 1px solid var(--border-subtle);
+    background: var(--ivory);
+    cursor: pointer;
+    padding: 0 6px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-shrink: 0;
+    box-shadow: inset 0 1px 3px rgba(0,0,0,0.08);
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+  }
+  [data-theme="dark"] .theme-switch {
+    background: #1C2929;
+    border-color: rgba(232,212,154,0.35);
+    box-shadow: inset 0 1px 4px rgba(0,0,0,0.45);
+  }
+  .theme-switch-icon {
+    width: 13px;
+    height: 13px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1;
+    color: var(--gold-dark);
+    transition: opacity 0.25s ease, color 0.25s ease;
+  }
+  .theme-switch-icon.moon { color: var(--warm-gray); opacity: 0.65; }
+  [data-theme="dark"] .theme-switch-icon.sun { opacity: 0.55; }
+  [data-theme="dark"] .theme-switch-icon.moon { color: var(--gold-light); opacity: 1; }
+  .theme-switch-thumb {
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: var(--surface);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    transition: transform 0.3s var(--ease-out-expo), background-color 0.3s ease;
+    z-index: 2;
+  }
+  [data-theme="dark"] .theme-switch-thumb {
+    transform: translateX(26px);
+    background: var(--gold);
+  }
+
+  /* Mobile Hamburger */
+  .nav-toggle {
+    display: none;
+    width: 42px; height: 42px;
+    border-radius: 12px;
+    border: 1px solid var(--border-subtle);
+    background: var(--surface);
+    color: var(--charcoal);
+    align-items: center; justify-content: center;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+  .mobile-menu {
+    position: fixed; inset: 0; z-index: 1200;
+    background: rgba(15, 74, 74, 0.96);
+    backdrop-filter: blur(18px);
+    color: var(--white);
+    display: flex; flex-direction: column; justify-content: space-between;
+    padding: 2rem;
+    opacity: 0; pointer-events: none;
+    transform: translateY(-12px);
+    transition: opacity 0.35s var(--ease-out-expo), transform 0.35s var(--ease-out-expo);
+  }
+  .mobile-menu.open { opacity: 1; pointer-events: auto; transform: translateY(0); }
+  .mobile-menu-top { display: flex; justify-content: space-between; align-items: center; }
+  .mobile-menu-close {
+    width: 42px; height: 42px; border-radius: 50%;
+    border: 1px solid rgba(255,255,255,0.25);
+    background: transparent; color: var(--white);
+    font-size: 1.4rem; cursor: pointer;
+  }
+  .mobile-menu-links { list-style: none; display: flex; flex-direction: column; gap: 1.3rem; margin: 2rem 0; }
+  .mobile-menu-links a, .mobile-menu-links button {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.1rem; font-weight: 400;
+    color: var(--white); text-decoration: none;
+    background: none; border: none; text-align: left; cursor: pointer;
+  }
+  .mobile-menu-actions { display: flex; flex-direction: column; gap: 0.75rem; }
+
+  /* ─── HERO ─── */
+  .hero {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    position: relative;
+    overflow: hidden;
+    padding: 0;
+  }
+  .hero-bg {
+    position: absolute; inset: 0;
+    background: linear-gradient(135deg, var(--ivory) 0%, var(--cream) 58%, var(--teal-pale) 100%);
+    z-index: 0;
+  }
+  .hero-ornament {
+    position: absolute;
+    right: -100px; top: -100px;
+    width: 620px; height: 620px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(201,168,76,0.11) 0%, transparent 70%);
+    z-index: 1;
+    animation: float 9s ease-in-out infinite;
+    pointer-events: none;
+  }
+  .hero-ornament-2 {
+    position: absolute;
+    left: -120px; bottom: -120px;
+    width: 520px; height: 520px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(27,107,107,0.08) 0%, transparent 70%);
+    z-index: 1;
+    animation: float 11s ease-in-out infinite reverse;
+    pointer-events: none;
+  }
+  @keyframes float {
+    0%, 100% { transform: translateY(0) scale(1); }
+    50% { transform: translateY(-20px) scale(1.03); }
+  }
+  .hero-content {
+    grid-column: 1;
+    display: flex; flex-direction: column; justify-content: center;
+    padding: 7.5rem 3rem 4.5rem 5rem;
+    position: relative; z-index: 2;
+  }
+  .hero-eyebrow {
+    display: inline-flex; align-items: center; gap: 12px;
+    font-size: 0.72rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--teal);
+    font-weight: 600;
+    margin-bottom: 1.4rem;
+    opacity: 0; animation: fadeUp 0.8s var(--ease-out-expo) 0.15s forwards;
+  }
+  .hero-eyebrow::before {
+    content: '';
+    display: block; width: 28px; height: 1.5px;
+    background: var(--teal);
+  }
+  .hero-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2.9rem, 4.6vw, 4.4rem);
+    line-height: 1.07;
+    font-weight: 300;
+    color: var(--charcoal);
+    margin-bottom: 0.5rem;
+    opacity: 0; animation: fadeUp 0.85s var(--ease-out-expo) 0.3s forwards;
+  }
+  .hero-title em { font-style: italic; color: var(--gold-dark); }
+  .hero-title strong {
+    display: block;
+    font-weight: 600;
+    color: var(--teal);
+  }
+  .hero-subtitle {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.55rem;
+    font-weight: 400;
+    font-style: italic;
+    color: var(--warm-gray);
+    margin-bottom: 1.3rem;
+    opacity: 0; animation: fadeUp 0.85s var(--ease-out-expo) 0.45s forwards;
+  }
+  .hero-desc {
+    font-size: 0.96rem;
+    line-height: 1.75;
+    color: var(--warm-gray);
+    max-width: 450px;
+    margin-bottom: 2.2rem;
+    opacity: 0; animation: fadeUp 0.85s var(--ease-out-expo) 0.58s forwards;
+  }
+  .hero-actions {
+    display: flex; gap: 0.9rem; flex-wrap: wrap; align-items: center;
+    opacity: 0; animation: fadeUp 0.85s var(--ease-out-expo) 0.7s forwards;
+  }
+
+  /* Buttons */
+  .btn-primary, .btn-outline, .btn-gold-soft, .btn-white, .btn-whatsapp {
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    padding: 0.92rem 1.85rem;
+    border-radius: 100px;
+    text-decoration: none;
+    font-family: inherit;
+    font-size: 0.85rem;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    cursor: pointer;
+    border: none;
+    transition: transform 0.25s var(--ease-out-expo), box-shadow 0.25s ease, background 0.25s ease, color 0.25s ease;
+  }
+  .btn-primary {
+    background: var(--teal);
+    color: var(--white);
+    box-shadow: 0 6px 22px rgba(27,107,107,0.26);
+  }
+  .btn-primary:hover {
+    background: var(--teal-light);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 28px rgba(27,107,107,0.34);
+  }
+  .btn-outline {
+    background: var(--surface);
+    color: var(--charcoal);
+    border: 1.5px solid var(--border-subtle);
+  }
+  .btn-outline:hover {
+    background: var(--charcoal);
+    border-color: var(--charcoal);
+    color: var(--cream);
+    transform: translateY(-2px);
+  }
+  .btn-gold-soft {
+    background: linear-gradient(135deg, rgba(201,168,76,0.16), rgba(27,107,107,0.12));
+    color: var(--teal-deep);
+    border: 1px solid rgba(201,168,76,0.45);
+  }
+  [data-theme="dark"] .btn-gold-soft {
+    color: var(--gold-light);
+    background: linear-gradient(135deg, rgba(201,168,76,0.2), rgba(35,131,131,0.22));
+    border-color: rgba(232,212,154,0.35);
+  }
+  .btn-gold-soft:hover {
+    background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+    color: var(--white);
+    transform: translateY(-2px);
+  }
+  .btn-white {
+    background: var(--white);
+    color: var(--teal);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.18);
+  }
+  .btn-white:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(0,0,0,0.26); }
+  .btn-whatsapp {
+    background: #25D366;
+    color: var(--white);
+    box-shadow: 0 4px 20px rgba(37,211,102,0.35);
+  }
+  .btn-whatsapp:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(37,211,102,0.5); }
+
+  .hero-stats {
+    display: flex; gap: 2rem; align-items: center;
+    margin-top: 2.6rem;
+    padding-top: 1.8rem;
+    border-top: 1px solid rgba(201,168,76,0.28);
+    max-width: 440px;
+    opacity: 0; animation: fadeUp 0.85s var(--ease-out-expo) 0.85s forwards;
+  }
+  .stat-item { text-align: left; }
+  .stat-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.25rem; font-weight: 600;
+    color: var(--charcoal); line-height: 1;
+  }
+  .stat-label {
+    font-size: 0.73rem; color: var(--warm-gray);
+    letter-spacing: 0.05em; margin-top: 4px;
+  }
+  .stat-divider { width: 1px; height: 34px; background: var(--gold-light); }
+
+  /* Hero Image Column */
+  .hero-image-col {
+    grid-column: 2;
+    display: flex; align-items: center; justify-content: center;
+    position: relative; z-index: 2;
+    padding: 6.5rem 4rem 3.5rem 2rem;
+    opacity: 0; animation: fadeIn 1s ease 0.45s forwards;
+  }
+  .hero-image-frame {
+    position: relative;
+    width: 420px; max-width: 100%;
+  }
+  .hero-image-frame::before {
+    content: '';
+    position: absolute;
+    inset: -14px;
+    border: 1.5px solid var(--gold-light);
+    border-radius: 40% 60% 60% 40% / 40% 40% 60% 60%;
+    animation: morphBorder 9s ease-in-out infinite;
+    z-index: -1;
+  }
+  @keyframes morphBorder {
+    0%, 100% { border-radius: 40% 60% 60% 40% / 40% 40% 60% 60%; }
+    50% { border-radius: 60% 40% 40% 60% / 60% 60% 40% 40%; }
+  }
+  .hero-photo-shell {
+    position: relative;
+    overflow: hidden;
+    border-radius: 35% 65% 65% 35% / 35% 35% 65% 65%;
+    animation: morphImg 9s ease-in-out infinite;
+    box-shadow: 0 24px 60px rgba(27,107,107,0.18);
+    border: 4px solid rgba(255,255,255,0.85);
+    background: var(--ivory);
+  }
+  .hero-photo-shell::after {
+    content: '';
+    position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(27,107,107,0.05) 0%, rgba(15,74,74,0.22) 100%);
+    pointer-events: none;
+  }
+  .hero-photo-shell img {
+    width: 100%;
+    height: 455px;
+    object-fit: cover;
+    display: block;
+    filter: contrast(1.04) saturate(1.06);
+  }
+  @keyframes morphImg {
+    0%, 100% { border-radius: 35% 65% 65% 35% / 35% 35% 65% 65%; }
+    50% { border-radius: 65% 35% 35% 65% / 65% 65% 35% 35%; }
+  }
+  .hero-badge {
+    position: absolute;
+    bottom: 24px; left: -24px;
+    background: var(--surface);
+    border: 1px solid var(--border-subtle);
+    backdrop-filter: blur(10px);
+    border-radius: 16px;
+    padding: 0.9rem 1.2rem;
+    box-shadow: 0 10px 30px var(--shadow-strong);
+    display: flex; align-items: center; gap: 10px;
+    z-index: 3;
+    animation: slideInLeft 0.8s var(--ease-out-expo) 0.9s both;
+  }
+  .hero-badge-icon {
+    width: 40px; height: 40px;
+    background: var(--teal-pale);
+    color: var(--teal);
+    border-radius: 11px;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .hero-badge-text { font-size: 0.78rem; }
+  .hero-badge-text strong { display: block; color: var(--charcoal); font-weight: 600; }
+  .hero-badge-text span { color: var(--warm-gray); }
+  .hero-badge-2 {
+    position: absolute;
+    top: 28px; right: -18px;
+    background: var(--teal);
+    border-radius: 16px;
+    padding: 0.9rem 1.25rem;
+    box-shadow: 0 10px 30px rgba(27,107,107,0.32);
+    color: var(--white);
+    z-index: 3;
+    animation: slideInRight 0.8s var(--ease-out-expo) 1.05s both;
+  }
+  .hero-badge-2 .num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.9rem; font-weight: 600; line-height: 1;
+    color: var(--gold-light);
+  }
+  .hero-badge-2 .lbl {
+    font-size: 0.7rem; opacity: 0.9; letter-spacing: 0.05em; margin-top: 2px;
+  }
+
+  /* ─── KEYFRAMES & SCROLL REVEAL ─── */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes slideInLeft {
+    from { opacity: 0; transform: translateX(-28px); }
+    to { opacity: 1; transform: translateX(0); }
+  }
+  @keyframes slideInRight {
+    from { opacity: 0; transform: translateX(28px); }
+    to { opacity: 1; transform: translateX(0); }
+  }
+  .reveal {
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity 0.75s var(--ease-out-expo), transform 0.75s var(--ease-out-expo);
+  }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+  .reveal-delay-1 { transition-delay: 0.08s; }
+  .reveal-delay-2 { transition-delay: 0.16s; }
+  .reveal-delay-3 { transition-delay: 0.24s; }
+  .reveal-delay-4 { transition-delay: 0.32s; }
+
+  /* ─── SECTION COMMONS ─── */
+  section { padding: 6.5rem 5rem; }
+  .section-eyebrow {
+    display: flex; align-items: center; gap: 12px;
+    font-size: 0.72rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--teal);
+    font-weight: 600;
+    margin-bottom: 0.9rem;
+  }
+  .section-eyebrow::before {
+    content: '';
+    display: block; width: 24px; height: 1.5px;
+    background: var(--teal);
+  }
+  .section-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2.2rem, 3.2vw, 3rem);
+    font-weight: 300;
+    color: var(--charcoal);
+    line-height: 1.15;
+    margin-bottom: 1.1rem;
+  }
+  .section-title em { font-style: italic; color: var(--gold-dark); }
+  .section-desc {
+    font-size: 0.95rem;
+    color: var(--warm-gray);
+    line-height: 1.75;
+    max-width: 520px;
+  }
+
+  /* ─── WHY CHOOSE US ─── */
+  .why-us {
+    background: var(--surface);
+    display: grid;
+    grid-template-columns: 0.95fr 1.05fr;
+    gap: 5rem;
+    align-items: center;
+  }
+  .why-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.2rem;
+  }
+  .why-card {
+    background: var(--cream);
+    border-radius: 20px;
+    padding: 1.85rem 1.6rem;
+    transition: transform 0.35s var(--ease-out-expo), box-shadow 0.35s ease;
+    position: relative;
+    overflow: hidden;
+    border: 1px solid var(--border-subtle);
+  }
+  .why-card::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: linear-gradient(135deg, var(--teal) 0%, var(--teal-light) 100%);
+    opacity: 0;
+    transition: opacity 0.35s ease;
+    border-radius: inherit;
+  }
+  .why-card:hover { transform: translateY(-5px); box-shadow: 0 14px 40px var(--shadow); }
+  .why-card:hover::before { opacity: 1; }
+  .why-card:hover .why-icon-wrap { background: rgba(255,255,255,0.18); color: var(--white); }
+  .why-card:hover .why-card-title { color: var(--white); }
+  .why-card:hover .why-card-desc { color: rgba(255,255,255,0.85); }
+  .why-icon-wrap {
+    width: 48px; height: 48px;
+    background: var(--teal-pale);
+    color: var(--teal);
+    border-radius: 14px;
+    display: flex; align-items: center; justify-content: center;
+    margin-bottom: 1.1rem;
+    position: relative; z-index: 1;
+    transition: background 0.35s, color 0.35s;
+  }
+  .why-card-title {
+    font-weight: 600;
+    font-size: 0.98rem;
+    color: var(--charcoal);
+    margin-bottom: 0.4rem;
+    position: relative; z-index: 1;
+    transition: color 0.35s;
+  }
+  .why-card-desc {
+    font-size: 0.84rem;
+    color: var(--warm-gray);
+    line-height: 1.6;
+    position: relative; z-index: 1;
+    transition: color 0.35s;
+  }
+
+  /* ─── DOCTOR (FIXED BADGE & RING POSITIONING) ─── */
+  .doctor-section {
+    background: var(--cream);
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 5rem;
+    align-items: center;
+  }
+  .doctor-img-wrap {
+    display: flex; justify-content: center;
+  }
+  .doctor-photo-frame {
+    position: relative;
+    width: 100%;
+    max-width: 410px;
+  }
+  .doctor-photo-frame img {
+    width: 100%;
+    aspect-ratio: 4 / 4.2;
+    object-fit: cover;
+    object-position: top center;
+    border-radius: 28px;
+    display: block;
+    box-shadow: 0 22px 60px var(--shadow-strong);
+    border: 4px solid var(--white);
+    transition: transform 0.45s var(--ease-out-expo);
+  }
+  .doctor-photo-frame:hover img { transform: scale(1.02); }
+  .doctor-accent {
+    position: absolute;
+    bottom: -26px; right: -26px;
+    width: 165px; height: 165px;
+    border-radius: 50%;
+    border: 1.5px dashed var(--gold-light);
+    z-index: -1;
+    animation: spin 24s linear infinite;
+  }
+  @keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+  .doctor-verified {
+    position: absolute;
+    top: 18px; right: -14px;
+    background: var(--gold);
+    color: var(--white);
+    border-radius: 100px;
+    padding: 0.52rem 1.05rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    display: inline-flex; align-items: center; gap: 6px;
+    box-shadow: 0 6px 22px rgba(201,168,76,0.45);
+    animation: pulse 2.4s ease-in-out infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { box-shadow: 0 6px 22px rgba(201,168,76,0.4); }
+    50% { box-shadow: 0 8px 32px rgba(201,168,76,0.7); }
+  }
+  .doctor-quote {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.38rem;
+    font-style: italic;
+    color: var(--teal);
+    line-height: 1.6;
+    margin: 1.5rem 0;
+    padding-left: 1.4rem;
+    border-left: 2.5px solid var(--gold);
+  }
+  .doctor-credentials { display: flex; gap: 0.75rem; flex-wrap: wrap; margin-top: 1.5rem; }
+  .credential-tag {
+    background: var(--teal-pale);
+    color: var(--teal);
+    border-radius: 100px;
+    padding: 0.42rem 1rem;
+    font-size: 0.78rem;
+    font-weight: 500;
+  }
+
+  /* ─── SERVICES (INTERACTIVE CARDS + DRAWER) ─── */
+  .services-section { background: var(--surface); }
+  .services-header {
+    display: flex; justify-content: space-between; align-items: flex-end;
+    gap: 2rem;
+    margin-bottom: 3.5rem;
+  }
+  .services-ai-banner {
+    margin-top: 2.5rem;
+    background: linear-gradient(135deg, var(--ivory), var(--teal-pale));
+    border: 1px solid rgba(27,107,107,0.16);
+    border-radius: 22px;
+    padding: 1.4rem 2rem;
+    display: flex; align-items: center; justify-content: space-between; gap: 1.5rem;
+    flex-wrap: wrap;
+  }
+  .services-ai-banner-text strong {
+    display: block; font-size: 1rem; color: var(--charcoal); margin-bottom: 0.2rem;
+  }
+  .services-ai-banner-text span {
+    font-size: 0.86rem; color: var(--warm-gray);
+  }
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+  }
+  .service-card {
+    background: var(--cream);
+    border-radius: 24px;
+    padding: 2.1rem 1.9rem 1.8rem;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.35s var(--ease-out-expo), box-shadow 0.35s ease, border-color 0.35s ease;
+    cursor: pointer;
+    border: 1px solid var(--border-subtle);
+    text-align: left;
+    display: flex; flex-direction: column; justify-content: space-between;
+  }
+  .service-card::after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--teal), var(--gold));
+    transform: scaleX(0);
+    transition: transform 0.35s var(--ease-out-expo);
+    transform-origin: left;
+  }
+  .service-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 48px var(--shadow);
+    border-color: rgba(201,168,76,0.35);
+  }
+  .service-card:hover::after { transform: scaleX(1); }
+  .service-top {
+    display: flex; justify-content: space-between; align-items: flex-start;
+    margin-bottom: 0.8rem;
+  }
+  .service-number {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 3.1rem;
+    font-weight: 300;
+    color: var(--gold-light);
+    line-height: 1;
+    transition: color 0.3s;
+  }
+  .service-card:hover .service-number { color: var(--gold); }
+  .service-icon-svg {
+    width: 42px; height: 42px;
+    border-radius: 12px;
+    background: var(--surface);
+    color: var(--teal);
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 4px 12px var(--shadow);
+    transition: transform 0.3s ease, background 0.3s ease, color 0.3s ease;
+  }
+  .service-card:hover .service-icon-svg {
+    background: var(--teal);
+    color: var(--white);
+    transform: rotate(-6deg) scale(1.06);
+  }
+  .service-name {
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: var(--charcoal);
+    margin-bottom: 0.5rem;
+  }
+  .service-desc {
+    font-size: 0.84rem;
+    color: var(--warm-gray);
+    line-height: 1.65;
+    margin-bottom: 1.2rem;
+  }
+  .service-more {
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--teal);
+    display: inline-flex; align-items: center; gap: 6px;
+    letter-spacing: 0.03em;
+  }
+  .service-card:hover .service-more svg { transform: translateX(4px); }
+  .service-more svg { transition: transform 0.25s ease; }
+
+  /* ─── TESTIMONIALS ─── */
+  .testimonials-section {
+    background: var(--teal);
+    position: relative;
+    overflow: hidden;
+  }
+  [data-theme="dark"] .testimonials-section { background: #0E3B3B; }
+  .testimonials-section::before {
+    content: '"';
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 28rem;
+    position: absolute;
+    top: -6rem; left: -1.5rem;
+    color: rgba(255,255,255,0.04);
+    line-height: 1;
+    pointer-events: none;
+  }
+  .testimonials-section .section-eyebrow { color: var(--gold-light); }
+  .testimonials-section .section-eyebrow::before { background: var(--gold-light); }
+  .testimonials-section .section-title { color: var(--white); }
+  .testimonials-section .section-title em { color: var(--gold-light); }
+  .testimonials-section .section-desc { color: rgba(255,255,255,0.72); }
+  .testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-top: 3.2rem;
+  }
+  .testimonial-card {
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.14);
+    border-radius: 24px;
+    padding: 2rem;
+    backdrop-filter: blur(10px);
+    transition: transform 0.3s ease, background 0.3s ease;
+  }
+  .testimonial-card:hover {
+    background: rgba(255,255,255,0.13);
+    transform: translateY(-4px);
+  }
+  .stars { color: var(--gold-light); letter-spacing: 2px; font-size: 0.9rem; margin-bottom: 1rem; }
+  .testimonial-text {
+    color: rgba(255,255,255,0.9);
+    line-height: 1.72;
+    font-style: italic;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.15rem;
+    margin-bottom: 1.5rem;
+  }
+  .testimonial-author { display: flex; align-items: center; gap: 10px; }
+  .author-avatar {
+    width: 40px; height: 40px;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--teal);
+    background: var(--white);
+  }
+  .author-name { font-size: 0.86rem; font-weight: 600; color: var(--white); }
+  .author-tag { font-size: 0.75rem; color: rgba(255,255,255,0.62); }
+
+  /* ─── FAQ (SMOOTH GRID ACCORDION) ─── */
+  .faq-section {
+    background: var(--ivory);
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 5rem;
+    align-items: start;
+  }
+  .faq-list { margin-top: 0.5rem; }
+  .faq-item { border-bottom: 1px solid var(--border-subtle); }
+  .faq-question {
+    width: 100%;
+    background: none; border: none; text-align: left;
+    padding: 1.45rem 0;
+    cursor: pointer;
+    font-family: inherit;
+    display: flex; justify-content: space-between; align-items: center;
+    font-size: 0.96rem;
+    font-weight: 500;
+    color: var(--charcoal);
+    gap: 1rem;
+  }
+  .faq-toggle {
+    width: 28px; height: 28px;
+    border-radius: 50%;
+    background: var(--teal-pale);
+    color: var(--teal);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.15rem;
+    flex-shrink: 0;
+    transition: transform 0.3s var(--ease-out-expo), background 0.3s, color 0.3s;
+  }
+  .faq-item.open .faq-toggle {
+    background: var(--teal);
+    color: var(--white);
+    transform: rotate(45deg);
+  }
+  .faq-answer-wrap {
+    display: grid;
+    grid-template-rows: 0fr;
+    transition: grid-template-rows 0.35s var(--ease-out-expo);
+  }
+  .faq-item.open .faq-answer-wrap { grid-template-rows: 1fr; }
+  .faq-answer-inner { overflow: hidden; }
+  .faq-answer {
+    font-size: 0.88rem;
+    color: var(--warm-gray);
+    line-height: 1.75;
+    padding-bottom: 1.4rem;
+  }
+
+  /* ─── APPOINTMENT ─── */
+  .appointment-section { background: var(--surface); text-align: center; }
+  .appointment-inner { max-width: 780px; margin: 0 auto; }
+  .appointment-card {
+    background: linear-gradient(135deg, var(--teal) 0%, var(--teal-deep) 100%);
+    border-radius: 32px;
+    padding: 3.8rem 3.2rem;
+    position: relative;
+    overflow: hidden;
+    margin-top: 3rem;
+    box-shadow: 0 24px 60px rgba(15,74,74,0.22);
+  }
+  .appointment-card::before {
+    content: '';
+    position: absolute;
+    top: -50%; right: -10%;
+    width: 60%; height: 200%;
+    background: rgba(255,255,255,0.045);
+    border-radius: 50%;
+    transform: skewX(-10deg);
+    pointer-events: none;
+  }
+  .appointment-card h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.35rem;
+    font-weight: 300;
+    color: var(--white);
+    margin-bottom: 0.8rem;
+    position: relative;
+  }
+  .appointment-card p {
+    color: rgba(255,255,255,0.78);
+    margin-bottom: 2.2rem;
+    font-size: 0.95rem;
+    line-height: 1.7;
+    max-width: 540px;
+    margin-left: auto; margin-right: auto;
+    position: relative;
+  }
+  .appt-actions {
+    display: flex; gap: 0.9rem; justify-content: center; flex-wrap: wrap;
+    position: relative;
+  }
+
+  /* ─── CONTACT ─── */
+  .contact-section {
+    background: var(--cream);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: start;
+  }
+  .contact-items { margin-top: 2rem; }
+  .contact-item { display: flex; gap: 1.15rem; align-items: flex-start; margin-bottom: 1.65rem; }
+  .contact-icon {
+    width: 44px; height: 44px;
+    background: var(--teal-pale);
+    color: var(--teal);
+    border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+    transition: all 0.25s ease;
+  }
+  .contact-item:hover .contact-icon { background: var(--teal); color: var(--white); transform: scale(1.05); }
+  .contact-label {
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--warm-gray);
+    margin-bottom: 0.2rem;
+  }
+  .contact-value { font-size: 0.95rem; color: var(--charcoal); font-weight: 400; line-height: 1.5; }
+  .contact-value a { color: inherit; text-decoration: none; transition: color 0.2s; }
+  .contact-value a:hover { color: var(--teal); }
+  .map-embed {
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 12px 40px var(--shadow);
+    height: 340px;
+    background: var(--ivory);
+  }
+  .map-embed iframe { width: 100%; height: 100%; border: 0; display: block; }
+  [data-theme="dark"] .map-embed iframe { filter: invert(90%) hue-rotate(180deg) brightness(94%) contrast(92%); }
+  .timing-card {
+    background: var(--surface);
+    border-radius: 20px;
+    padding: 1.8rem;
+    border: 1px solid var(--border-subtle);
+    box-shadow: 0 4px 20px var(--shadow);
+    margin-top: 1.8rem;
+  }
+  .timing-card h4 {
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--warm-gray);
+    margin-bottom: 1rem;
+  }
+  .timing-row {
+    display: flex; justify-content: space-between;
+    padding: 0.55rem 0;
+    border-bottom: 1px solid var(--ivory);
+    font-size: 0.88rem;
+  }
+  .timing-row:last-child { border-bottom: none; }
+  .timing-day { color: var(--warm-gray); }
+  .timing-time { font-weight: 600; color: var(--teal); }
+
+  /* ─── FOOTER ─── */
+  footer {
+    background: #2C2C2A;
+    color: rgba(255,255,255,0.68);
+    padding: 3.2rem 5rem 4.8rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+  }
+  [data-theme="dark"] footer {
+    background: #0A0E0E;
+    border-top: 1px solid var(--border-subtle);
+  }
+  footer .logo-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.35rem;
+    color: var(--white);
+    font-weight: 400;
+  }
+  footer p { font-size: 0.82rem; }
+  .footer-links { display: flex; gap: 1.4rem; flex-wrap: wrap; }
+  .footer-links a {
+    color: rgba(255,255,255,0.72);
+    text-decoration: none; font-size: 0.82rem; transition: color 0.2s;
+  }
+  .footer-links a:hover { color: var(--gold-light); }
+
+  /* ─── FLOATING ACTION DOCK (AI + WHATSAPP, NO FOOTER OVERLAP) ─── */
+  .floating-dock {
+    position: fixed;
+    bottom: 1.4rem; right: 1.4rem;
+    z-index: 600;
+    display: flex; align-items: center; gap: 0.75rem;
+  }
+  .ai-launcher {
+    display: inline-flex; align-items: center; gap: 9px;
+    background: linear-gradient(135deg, var(--teal) 0%, var(--teal-deep) 100%);
+    color: var(--white);
+    border: 1px solid rgba(232,212,154,0.45);
+    padding: 0.82rem 1.3rem;
+    border-radius: 100px;
+    font-family: inherit;
+    font-size: 0.84rem;
+    font-weight: 500;
+    cursor: pointer;
+    box-shadow: 0 10px 28px rgba(15,74,74,0.34);
+    transition: transform 0.25s var(--ease-out-expo), box-shadow 0.25s ease;
+  }
+  .ai-launcher:hover { transform: translateY(-2px); box-shadow: 0 14px 34px rgba(15,74,74,0.42); }
+  .ai-pulse-dot {
+    width: 8px; height: 8px; border-radius: 50%;
+    background: var(--gold-light);
+    box-shadow: 0 0 0 0 rgba(232,212,154,0.7);
+    animation: aiPulse 2s infinite;
+  }
+  @keyframes aiPulse {
+    0% { box-shadow: 0 0 0 0 rgba(232,212,154,0.7); }
+    70% { box-shadow: 0 0 0 8px rgba(232,212,154,0); }
+    100% { box-shadow: 0 0 0 0 rgba(232,212,154,0); }
+  }
+  .wa-float {
+    width: 50px; height: 50px;
+    background: #25D366;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    text-decoration: none;
+    box-shadow: 0 8px 24px rgba(37,211,102,0.4);
+    transition: transform 0.25s ease;
+  }
+  .wa-float:hover { transform: scale(1.08); }
+  .wa-float svg { width: 25px; height: 25px; fill: white; }
+
+  /* ─── MODALS & SLIDE-OVER DRAWERS ─── */
+  .overlay-backdrop {
+    position: fixed; inset: 0; z-index: 1500;
+    background: rgba(20, 24, 24, 0.55);
+    backdrop-filter: blur(6px);
+    opacity: 0; pointer-events: none;
+    transition: opacity 0.3s ease;
+  }
+  .overlay-backdrop.open { opacity: 1; pointer-events: auto; }
+
+  /* Booking Modal */
+  .modal-dialog {
+    position: fixed;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -46%) scale(0.96);
+    z-index: 1600;
+    width: min(560px, calc(100vw - 2rem));
+    max-height: calc(100vh - 2.5rem);
+    overflow-y: auto;
+    background: var(--cream);
+    border-radius: 28px;
+    box-shadow: 0 30px 80px rgba(0,0,0,0.28);
+    padding: 2.2rem;
+    opacity: 0; pointer-events: none;
+    transition: opacity 0.3s var(--ease-out-expo), transform 0.35s var(--ease-out-expo);
+  }
+  .modal-dialog.open {
+    opacity: 1; pointer-events: auto;
+    transform: translate(-50%, -50%) scale(1);
+  }
+  .modal-header {
+    display: flex; justify-content: space-between; align-items: flex-start;
+    margin-bottom: 1.4rem;
+  }
+  .modal-header h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2rem; font-weight: 500; color: var(--charcoal);
+  }
+  .modal-header p { font-size: 0.84rem; color: var(--warm-gray); margin-top: 2px; }
+  .close-circle {
+    width: 36px; height: 36px; border-radius: 50%;
+    border: 1px solid var(--border-subtle);
+    background: var(--surface); color: var(--charcoal);
+    font-size: 1.2rem; cursor: pointer;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+  }
+  .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.9rem; }
+  .form-field { display: flex; flex-direction: column; gap: 0.35rem; margin-bottom: 0.95rem; text-align: left; }
+  .form-field label {
+    font-size: 0.74rem; font-weight: 600; text-transform: uppercase;
+    letter-spacing: 0.08em; color: var(--warm-gray);
+  }
+  .form-field input, .form-field select, .form-field textarea {
+    width: 100%;
+    padding: 0.8rem 0.95rem;
+    border-radius: 12px;
+    border: 1px solid var(--border-subtle);
+    background: var(--surface);
+    font-family: inherit; font-size: 0.9rem; color: var(--charcoal);
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+  }
+  .form-field input:focus, .form-field select:focus, .form-field textarea:focus {
+    border-color: var(--teal);
+    box-shadow: 0 0 0 3px rgba(27,107,107,0.12);
+  }
+  .slot-pills { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+  .slot-pill {
+    padding: 0.5rem 0.85rem; border-radius: 100px;
+    border: 1px solid rgba(27,107,107,0.28);
+    background: var(--surface); color: var(--charcoal);
+    font-family: inherit; font-size: 0.78rem; cursor: pointer;
+    transition: all 0.2s;
+  }
+  .slot-pill.selected { background: var(--teal); color: var(--white); border-color: var(--teal); }
+  .booking-note {
+    font-size: 0.78rem; color: var(--gold-dark);
+    background: rgba(201,168,76,0.14);
+    border-radius: 10px; padding: 0.65rem 0.85rem;
+    margin-bottom: 1rem; display: none;
+  }
+  .booking-success {
+    background: var(--teal-pale);
+    border: 1px solid rgba(27,107,107,0.2);
+    border-radius: 16px;
+    padding: 1.25rem;
+    margin-top: 1rem;
+    display: none;
+    text-align: left;
+  }
+  .booking-success h4 { color: var(--teal); font-size: 1rem; margin-bottom: 0.35rem; }
+  .booking-success p { font-size: 0.84rem; color: var(--charcoal); line-height: 1.55; margin-bottom: 0.85rem; }
+  .booking-success-actions { display: flex; gap: 0.6rem; flex-wrap: wrap; }
+
+  /* Slide-Over Drawer (Service Detail & Ask SmileAI) */
+  .side-drawer {
+    position: fixed; top: 0; right: 0; bottom: 0;
+    z-index: 1600;
+    width: min(460px, 100vw);
+    background: var(--cream);
+    box-shadow: -18px 0 60px rgba(0,0,0,0.22);
+    display: flex; flex-direction: column;
+    transform: translateX(102%);
+    transition: transform 0.38s var(--ease-out-expo);
+  }
+  .side-drawer.open { transform: translateX(0); }
+  .drawer-head {
+    padding: 1.3rem 1.5rem;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border-subtle);
+    display: flex; justify-content: space-between; align-items: center; gap: 1rem;
+  }
+  .drawer-head-title { display: flex; align-items: center; gap: 10px; }
+  .drawer-badge-icon {
+    width: 38px; height: 38px; border-radius: 12px;
+    background: linear-gradient(135deg, var(--teal), var(--teal-deep));
+    color: var(--gold-light);
+    display: flex; align-items: center; justify-content: center;
+  }
+  .drawer-head h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.55rem; font-weight: 600; color: var(--charcoal); line-height: 1.1;
+  }
+  .drawer-head span { font-size: 0.74rem; color: var(--warm-gray); display: block; }
+  .drawer-body { flex: 1; overflow-y: auto; padding: 1.35rem 1.5rem; }
+
+  /* Ask SmileAI Drawer Styles */
+  .ai-tabs {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 0.45rem;
+    background: var(--ivory); padding: 0.35rem; border-radius: 14px;
+    margin-bottom: 1rem;
+  }
+  .ai-tab {
+    border: none; background: transparent;
+    padding: 0.6rem 0.75rem; border-radius: 10px;
+    font-family: inherit; font-size: 0.8rem; font-weight: 600;
+    color: var(--warm-gray); cursor: pointer; transition: all 0.2s;
+  }
+  .ai-tab.active { background: var(--surface); color: var(--teal); box-shadow: 0 2px 8px var(--shadow); }
+  .ai-status-bar {
+    display: flex; justify-content: space-between; align-items: center;
+    font-size: 0.73rem; color: var(--warm-gray);
+    background: var(--surface); border: 1px solid var(--border-subtle);
+    padding: 0.45rem 0.75rem; border-radius: 10px; margin-bottom: 0.9rem;
+  }
+  .ai-status-pill {
+    display: inline-flex; align-items: center; gap: 6px; font-weight: 600; color: var(--teal);
+  }
+  .ai-status-dot { width: 7px; height: 7px; border-radius: 50%; background: #22c55e; }
+  .ai-chips { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-bottom: 1rem; }
+  .ai-chip {
+    background: var(--surface); border: 1px solid rgba(27,107,107,0.25);
+    color: var(--teal); border-radius: 100px;
+    padding: 0.42rem 0.8rem; font-family: inherit; font-size: 0.76rem;
+    cursor: pointer; transition: all 0.2s;
+  }
+  [data-theme="dark"] .ai-chip { color: var(--teal-light); }
+  .ai-chip:hover { background: var(--teal); color: var(--white); }
+  .ai-messages { display: flex; flex-direction: column; gap: 0.8rem; }
+  .ai-msg {
+    max-width: 88%; padding: 0.85rem 1rem; border-radius: 16px;
+    font-size: 0.87rem; line-height: 1.6;
+  }
+  .ai-msg.bot {
+    align-self: flex-start;
+    background: var(--surface);
+    border: 1px solid var(--border-subtle);
+    color: var(--charcoal);
+    border-bottom-left-radius: 4px;
+  }
+  .ai-msg.user {
+    align-self: flex-end;
+    background: var(--teal);
+    color: var(--white);
+    border-bottom-right-radius: 4px;
+  }
+  .triage-card {
+    background: var(--surface);
+    border: 1px solid rgba(27,107,107,0.24);
+    border-radius: 18px;
+    padding: 1.15rem;
+    margin-top: 0.85rem;
+    box-shadow: 0 8px 24px var(--shadow);
+  }
+  .triage-urgency {
+    display: inline-block; font-size: 0.7rem; font-weight: 700;
+    text-transform: uppercase; letter-spacing: 0.08em;
+    padding: 0.28rem 0.7rem; border-radius: 100px; margin-bottom: 0.6rem;
+  }
+  .urgency-routine { background: var(--teal-pale); color: var(--teal); }
+  .urgency-soon { background: #fef3c7; color: #92400e; }
+  .urgency-urgent { background: #fee2e2; color: #b91c1c; }
+  .triage-card h4 { font-size: 1.05rem; color: var(--charcoal); margin-bottom: 0.4rem; }
+  .triage-card p { font-size: 0.84rem; color: var(--warm-gray); line-height: 1.55; margin-bottom: 0.65rem; }
+  .drawer-foot {
+    padding: 0.95rem 1.25rem 1.1rem;
+    background: var(--surface);
+    border-top: 1px solid var(--border-subtle);
+  }
+  .ai-input-row { display: flex; gap: 0.5rem; align-items: center; }
+  .ai-input-row input {
+    flex: 1; padding: 0.8rem 1rem; border-radius: 100px;
+    border: 1px solid var(--border-subtle); background: var(--cream);
+    color: var(--charcoal);
+    font-family: inherit; font-size: 0.88rem; outline: none;
+  }
+  .ai-input-row input:focus { border-color: var(--teal); }
+  .ai-send-btn {
+    width: 42px; height: 42px; border-radius: 50%;
+    border: none; background: var(--teal); color: var(--white);
+    display: flex; align-items: center; justify-content: center;
+    cursor: pointer; flex-shrink: 0;
+  }
+  .ai-disclaimer {
+    font-size: 0.7rem; color: var(--warm-gray); text-align: center; margin-top: 0.55rem;
+  }
+
+  /* Service Detail Drawer content */
+  .svc-meta-row { display: flex; gap: 0.6rem; flex-wrap: wrap; margin: 0.9rem 0 1.25rem; }
+  .svc-meta-pill {
+    background: var(--teal-pale); color: var(--teal);
+    padding: 0.38rem 0.85rem; border-radius: 100px; font-size: 0.76rem; font-weight: 600;
+  }
+  .svc-section-label {
+    font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.12em;
+    color: var(--warm-gray); font-weight: 600; margin: 1.2rem 0 0.5rem;
+  }
+  .svc-list { padding-left: 1.1rem; color: var(--charcoal); font-size: 0.88rem; line-height: 1.7; }
+
+  /* ─── RESPONSIVE ─── */
+  @media (max-width: 960px) {
+    section { padding: 4.8rem 1.6rem; }
+    nav { padding: 0.95rem 1.5rem; }
+    nav.scrolled { padding: 0.75rem 1.5rem; }
+    .nav-links { display: none; }
+    .nav-toggle { display: inline-flex; }
+    .hero { grid-template-columns: 1fr; min-height: auto; }
+    .hero-content { padding: 6.8rem 1.6rem 3.5rem; }
+    .hero-image-col { display: none; }
+    .why-us, .doctor-section, .faq-section, .contact-section {
+      grid-template-columns: 1fr;
+      gap: 2.8rem;
+    }
+    .services-grid, .testimonials-grid { grid-template-columns: 1fr; }
+    .why-cards { grid-template-columns: 1fr; }
+    .services-header { flex-direction: column; gap: 1rem; align-items: flex-start; }
+    .appointment-card { padding: 2.5rem 1.5rem; }
+    .form-grid { grid-template-columns: 1fr; }
+    footer { padding: 2.5rem 1.6rem 5.5rem; flex-direction: column; text-align: center; }
+    .floating-dock { bottom: 1rem; right: 1rem; }
+    .ai-launcher span.label-long { display: none; }
+  }
+
+  /* ─── REDUCED MOTION ─── */
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+    .reveal { opacity: 1; transform: none; }
+  }
+</style>
+</head>
+<body>
+
+<div id="progress-bar"></div>
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursor-ring"></div>
+
+<!-- Floating Dock: Ask SmileAI + WhatsApp -->
+<div class="floating-dock">
+  <button type="button" class="ai-launcher" id="open-ai-btn" aria-label="Ask SmileAI Dental Assistant">
+    <span class="ai-pulse-dot"></span>
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.8a2 2 0 0 0 1.3 1.3L21 12l-5.8 1.9a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.8a2 2 0 0 0-1.3-1.3L3 12l5.8-1.9a2 2 0 0 0 1.3-1.3L12 3z"/></svg>
+    <span>Ask SmileAI</span>
+  </button>
+  <a class="wa-float" href="https://wa.me/918340564409?text=Hello%20I%20want%20to%20book%20a%20dental%20appointment" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </a>
+</div>
+
+<!-- Navigation -->
+<nav id="navbar">
+  <a href="#" class="nav-logo">
+    <img src="https://harshkishore50-dot-com.github.io/yugals-premier-smile/Picture/logo.png" alt="Yugal's Premier Smile Logo" onerror="this.style.display='none'"/>
+    <div class="nav-logo-text">
+      Yugal's Premier Smile
+      <span>Dental Clinic · Ranchi</span>
+    </div>
+  </a>
+  <div class="nav-right">
+    <ul class="nav-links">
+      <li><a href="#why-us">About</a></li>
+      <li><a href="#doctor">Doctor</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li>
+        <button type="button" class="nav-link-btn nav-ai-pill" data-open-ai>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l1.9 5.8a2 2 0 0 0 1.3 1.3L21 12l-5.8 1.9a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.8a2 2 0 0 0-1.3-1.3L3 12l5.8-1.9a2 2 0 0 0 1.3-1.3L12 3z"/></svg>
+          Ask AI
+        </button>
+      </li>
+      <li><button type="button" class="nav-cta" data-open-booking>Book Now</button></li>
+    </ul>
+    <button type="button" class="theme-switch" id="theme-toggle" role="switch" aria-checked="false" aria-label="Toggle dark mode" title="Toggle dark mode">
+      <span class="theme-switch-icon sun" aria-hidden="true">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+      </span>
+      <span class="theme-switch-icon moon" aria-hidden="true">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+      </span>
+      <span class="theme-switch-thumb" aria-hidden="true"></span>
+    </button>
+    <button type="button" class="nav-toggle" id="mobile-menu-open" aria-label="Open navigation menu" aria-expanded="false">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile Drawer Menu -->
+<div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+  <div class="mobile-menu-top">
+    <span style="font-family:'Cormorant Garamond',serif;font-size:1.3rem;">Yugal's Premier Smile</span>
+    <button type="button" class="mobile-menu-close" id="mobile-menu-close" aria-label="Close menu">&times;</button>
+  </div>
+  <ul class="mobile-menu-links">
+    <li><a href="#why-us" class="mobile-nav-link">About Clinic</a></li>
+    <li><a href="#doctor" class="mobile-nav-link">Dr. Chinmoy Anand</a></li>
+    <li><a href="#services" class="mobile-nav-link">Dental Services</a></li>
+    <li><a href="#testimonials" class="mobile-nav-link">Patient Reviews</a></li>
+    <li><a href="#faq" class="mobile-nav-link">FAQs</a></li>
+    <li><a href="#contact" class="mobile-nav-link">Location &amp; Hours</a></li>
+  </ul>
+  <div class="mobile-menu-actions">
+    <button type="button" class="btn-white" data-open-booking>Book Appointment</button>
+    <button type="button" class="btn-gold-soft" style="background:rgba(255,255,255,0.14);color:#fff;border-color:rgba(255,255,255,0.3);" data-open-ai>Ask SmileAI Assistant</button>
+  </div>
+</div>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-ornament"></div>
+  <div class="hero-ornament-2"></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">Best Dental Clinic in Ranchi</div>
+    <h1 class="hero-title">
+      Transform Your <em>Smile</em> with<br>
+      <strong>Yugal's Premier Smile</strong>
+    </h1>
+    <p class="hero-subtitle">Advanced Care, Gentle Touch</p>
+    <p class="hero-desc">Experience painless, precision dental care in a calm and welcoming environment. From preventive check-ups to complete smile makeovers, your confident smile begins here.</p>
+    <div class="hero-actions">
+      <button type="button" class="btn-primary" data-open-booking>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        Book Appointment
+      </button>
+      <button type="button" class="btn-gold-soft" data-open-ai>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.8a2 2 0 0 0 1.3 1.3L21 12l-5.8 1.9a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.8a2 2 0 0 0-1.3-1.3L3 12l5.8-1.9a2 2 0 0 0 1.3-1.3L12 3z"/></svg>
+        Ask SmileAI
+      </button>
+      <a href="#services" class="btn-outline">Our Services &rarr;</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item">
+        <div class="stat-num" data-count="500" data-suffix="+">500+</div>
+        <div class="stat-label">Happy Patients</div>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <div class="stat-num" data-count="6" data-suffix="+">6+</div>
+        <div class="stat-label">Specialized Services</div>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <div class="stat-num" data-count="5" data-suffix=".0★">5.0★</div>
+        <div class="stat-label">Google Rating</div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-image-col">
+    <div class="hero-image-frame">
+      <div class="hero-photo-shell">
+        <img src="https://harshkishore50-dot-com.github.io/yugals-premier-smile/Picture/clinic-hero.jpg" alt="Modern painless dental treatment at Yugal's Premier Smile Dental Clinic" onerror="this.src='https://images.unsplash.com/photo-1609840114035-3c981b782dfe?w=700&q=85'"/>
+      </div>
+      <div class="hero-badge">
+        <div class="hero-badge-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+        </div>
+        <div class="hero-badge-text">
+          <strong>Pain-Free Treatment</strong>
+          <span>Gentle modern techniques</span>
+        </div>
+      </div>
+      <div class="hero-badge-2">
+        <div class="num">5.0 ★</div>
+        <div class="lbl">Google Rating</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Why Choose Us -->
+<section class="why-us" id="why-us">
+  <div>
+    <div class="section-eyebrow reveal">Why Choose Us</div>
+    <h2 class="section-title reveal reveal-delay-1">Your smile deserves <em>the best care</em></h2>
+    <p class="section-desc reveal reveal-delay-2">We combine modern diagnostic technology with gentle, unhurried care to make every visit calm, transparent, and comfortable.</p>
+  </div>
+  <div class="why-cards">
+    <div class="why-card reveal">
+      <div class="why-icon-wrap">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.77 1.02 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+      </div>
+      <div class="why-card-title">Advanced Technology</div>
+      <div class="why-card-desc">Digital X-rays &amp; painless diagnostics for accurate, efficient care.</div>
+    </div>
+    <div class="why-card reveal reveal-delay-1">
+      <div class="why-icon-wrap">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+      </div>
+      <div class="why-card-title">Gentle Care</div>
+      <div class="why-card-desc">Comfort-focused, patient-friendly approach for anxious &amp; young patients.</div>
+    </div>
+    <div class="why-card reveal reveal-delay-2">
+      <div class="why-icon-wrap">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+      </div>
+      <div class="why-card-title">Sterile Clinic</div>
+      <div class="why-card-desc">Strict multi-stage sterilization &amp; clinical hygiene protocols.</div>
+    </div>
+    <div class="why-card reveal reveal-delay-3">
+      <div class="why-icon-wrap">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.8a2 2 0 0 0 1.3 1.3L21 12l-5.8 1.9a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.8a2 2 0 0 0-1.3-1.3L3 12l5.8-1.9a2 2 0 0 0 1.3-1.3L12 3z"/></svg>
+      </div>
+      <div class="why-card-title">Smile Makeovers</div>
+      <div class="why-card-desc">Cosmetic &amp; restorative solutions tailored to your natural facial balance.</div>
+    </div>
+  </div>
+</section>
+
+<!-- Doctor -->
+<section class="doctor-section" id="doctor">
+  <div class="doctor-img-wrap reveal">
+    <div class="doctor-photo-frame">
+      <img src="https://harshkishore50-dot-com.github.io/yugals-premier-smile/Picture/doctor.jpg" alt="Dr. Chinmoy Anand — Cosmetic and Restorative Dentist in Ranchi" onerror="this.src='https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=700&q=85'"/>
+      <div class="doctor-accent"></div>
+      <div class="doctor-verified">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        Verified Dentist
+      </div>
+    </div>
+  </div>
+  <div>
+    <div class="section-eyebrow reveal">Meet Your Dentist</div>
+    <h2 class="section-title reveal reveal-delay-1">Dr. Chinmoy <em>Anand</em></h2>
+    <p class="reveal reveal-delay-2" style="color: var(--charcoal); font-weight: 500; font-size: 0.94rem; line-height: 1.7;">
+      BDS – Cosmetic &amp; Restorative Dentist<br>
+      <span style="color: var(--warm-gray); font-weight: 400;">ABSMIDS, Mangalore · Clinical Practice Experience at Samara, Russia</span>
+    </p>
+    <p class="reveal reveal-delay-2" style="margin-top: 1rem; font-size: 0.94rem; color: var(--warm-gray); line-height: 1.8;">
+      Dr. Chinmoy Anand is dedicated to creating confident, healthy smiles through modern, painless dental care. With advanced training in cosmetic and restorative dentistry, he focuses on clinical precision, patient education, and long-lasting results.
+    </p>
+    <blockquote class="doctor-quote reveal reveal-delay-3">
+      "Every smile tells a story — my goal is to make yours confident and beautiful."
+    </blockquote>
+    <div class="doctor-credentials reveal reveal-delay-4">
+      <span class="credential-tag">Cosmetic Dentistry</span>
+      <span class="credential-tag">Restorative Care</span>
+      <span class="credential-tag">Painless Treatment</span>
+      <span class="credential-tag">Kids Specialist</span>
+    </div>
+  </div>
+</section>
+
+<!-- Services -->
+<section class="services-section" id="services">
+  <div class="services-header">
+    <div>
+      <div class="section-eyebrow reveal">Our Expertise</div>
+      <h2 class="section-title reveal reveal-delay-1">Complete Dental <em>Solutions</em></h2>
+    </div>
+    <p class="section-desc reveal reveal-delay-2">Click any treatment card to view procedure details, visit duration, and aftercare guidance.</p>
+  </div>
+
+  <div class="services-grid">
+    <button type="button" class="service-card reveal" data-service="general">
+      <div>
+        <div class="service-top">
+          <span class="service-number">01</span>
+          <span class="service-icon-svg">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </span>
+        </div>
+        <div class="service-name">General Dentistry</div>
+        <div class="service-desc">Comprehensive check-ups, ultrasonic scaling, tooth-colored fillings, and preventive oral health care.</div>
+      </div>
+      <span class="service-more">View details &amp; duration <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+    </button>
+
+    <button type="button" class="service-card reveal reveal-delay-1" data-service="whitening">
+      <div>
+        <div class="service-top">
+          <span class="service-number">02</span>
+          <span class="service-icon-svg">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.8a2 2 0 0 0 1.3 1.3L21 12l-5.8 1.9a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.8a2 2 0 0 0-1.3-1.3L3 12l5.8-1.9a2 2 0 0 0 1.3-1.3L12 3z"/></svg>
+          </span>
+        </div>
+        <div class="service-name">Teeth Whitening</div>
+        <div class="service-desc">Enamel-safe professional whitening that lifts deep stains and brightens your smile visibly.</div>
+      </div>
+      <span class="service-more">View details &amp; duration <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+    </button>
+
+    <button type="button" class="service-card reveal reveal-delay-2" data-service="rct">
+      <div>
+        <div class="service-top">
+          <span class="service-number">03</span>
+          <span class="service-icon-svg">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          </span>
+        </div>
+        <div class="service-name">Root Canal Treatment</div>
+        <div class="service-desc">Painless rotary endodontic therapy that relieves acute toothache and saves your natural tooth.</div>
+      </div>
+      <span class="service-more">View details &amp; duration <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+    </button>
+
+    <button type="button" class="service-card reveal reveal-delay-1" data-service="implants">
+      <div>
+        <div class="service-top">
+          <span class="service-number">04</span>
+          <span class="service-icon-svg">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9 12l2 2 4-4"/></svg>
+          </span>
+        </div>
+        <div class="service-name">Dental Implants</div>
+        <div class="service-desc">Permanent, natural-looking tooth replacements engineered for lifelong chewing comfort and aesthetics.</div>
+      </div>
+      <span class="service-more">View details &amp; duration <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+    </button>
+
+    <button type="button" class="service-card reveal reveal-delay-2" data-service="ortho">
+      <div>
+        <div class="service-top">
+          <span class="service-number">05</span>
+          <span class="service-icon-svg">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="8" rx="4"/><line x1="9" y1="8" x2="9" y2="16"/><line x1="15" y1="8" x2="15" y2="16"/></svg>
+          </span>
+        </div>
+        <div class="service-name">Orthodontics</div>
+        <div class="service-desc">Ceramic, metal braces and clear aligners for balanced teeth alignment and a harmonious bite.</div>
+      </div>
+      <span class="service-more">View details &amp; duration <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+    </button>
+
+    <button type="button" class="service-card reveal reveal-delay-3" data-service="kids">
+      <div>
+        <div class="service-top">
+          <span class="service-number">06</span>
+          <span class="service-icon-svg">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+          </span>
+        </div>
+        <div class="service-name">Kids Dentistry</div>
+        <div class="service-desc">Gentle, reassuring pediatric visits, fluoride care, and cavity prevention built for young smiles.</div>
+      </div>
+      <span class="service-more">View details &amp; duration <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+    </button>
+  </div>
+
+  <div class="services-ai-banner reveal">
+    <div class="services-ai-banner-text">
+      <strong>Not sure which treatment fits your symptoms?</strong>
+      <span>Describe your toothache, sensitivity, or smile goal to SmileAI for instant guidance and 1-click consultation pre-fill.</span>
+    </div>
+    <button type="button" class="btn-primary" data-open-ai-triage>Run AI Symptom Check &rarr;</button>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section class="testimonials-section" id="testimonials">
+  <div class="section-eyebrow reveal">Patient Stories</div>
+  <h2 class="section-title reveal reveal-delay-1">What Our Patients <em>Say</em></h2>
+  <p class="section-desc reveal reveal-delay-2">Real experiences from patients in Ranchi who trusted us with their smiles.</p>
+  <div class="testimonials-grid">
+    <div class="testimonial-card reveal">
+      <div class="stars">★★★★★</div>
+      <p class="testimonial-text">"Very clean clinic and painless treatment. Highly recommended — I was nervous but Dr. Anand made me completely at ease."</p>
+      <div class="testimonial-author">
+        <div class="author-avatar">RK</div>
+        <div>
+          <div class="author-name">Rahul Kumar</div>
+          <div class="author-tag">Verified Patient · Root Canal</div>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial-card reveal reveal-delay-1">
+      <div class="stars">★★★★★</div>
+      <p class="testimonial-text">"Doctor explained everything clearly. I felt informed at every step. Very satisfied with my teeth whitening results!"</p>
+      <div class="testimonial-author">
+        <div class="author-avatar">PS</div>
+        <div>
+          <div class="author-name">Pooja Sharma</div>
+          <div class="author-tag">Verified Patient · Whitening</div>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial-card reveal reveal-delay-2">
+      <div class="stars">★★★★★</div>
+      <p class="testimonial-text">"Best dental clinic in Ranchi! Friendly staff, modern equipment, and the most painless dental experience I've ever had."</p>
+      <div class="testimonial-author">
+        <div class="author-avatar">AV</div>
+        <div>
+          <div class="author-name">Aman Verma</div>
+          <div class="author-tag">Verified Patient · Implants</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div style="text-align: center; margin-top: 3rem;" class="reveal">
+    <a href="https://www.google.com/search?q=Yugal's+Premier+Smile+Dental+Clinic+Ranchi" target="_blank" rel="noopener" class="btn-white">View All Google Reviews &rarr;</a>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq-section" id="faq">
+  <div>
+    <div class="section-eyebrow reveal">Got Questions?</div>
+    <h2 class="section-title reveal reveal-delay-1">Frequently <em>Asked</em> Questions</h2>
+    <p class="section-desc reveal reveal-delay-2">Everything you need to know before your visit. Still have a question? Ask SmileAI or call our clinic directly.</p>
+    <div style="margin-top: 2rem; display: flex; gap: 0.75rem; flex-wrap: wrap;" class="reveal reveal-delay-3">
+      <a href="tel:+918340564409" class="btn-primary">Call +91 8340564409</a>
+      <button type="button" class="btn-outline" data-open-ai>Ask SmileAI</button>
+    </div>
+  </div>
+  <div class="faq-list reveal reveal-delay-1">
+    <div class="faq-item">
+      <button type="button" class="faq-question" aria-expanded="false">
+        Is dental treatment painful?
+        <span class="faq-toggle">+</span>
+      </button>
+      <div class="faq-answer-wrap"><div class="faq-answer-inner"><div class="faq-answer">No. We use modern painless techniques, gentle local anesthesia, and calm chairside pacing to ensure your complete comfort throughout every procedure.</div></div></div>
+    </div>
+    <div class="faq-item">
+      <button type="button" class="faq-question" aria-expanded="false">
+        Do you accept emergency dental cases?
+        <span class="faq-toggle">+</span>
+      </button>
+      <div class="faq-answer-wrap"><div class="faq-answer-inner"><div class="faq-answer">Yes, we accept emergency dental cases for severe toothaches, swelling, or chipped teeth. Please call +91 8340564409 immediately so we can prioritize your slot.</div></div></div>
+    </div>
+    <div class="faq-item">
+      <button type="button" class="faq-question" aria-expanded="false">
+        Do you treat children?
+        <span class="faq-toggle">+</span>
+      </button>
+      <div class="faq-answer-wrap"><div class="faq-answer-inner"><div class="faq-answer">Absolutely! Our Kids Dentistry service is designed to be gentle, reassuring, and anxiety-free so children build lifelong healthy dental habits.</div></div></div>
+    </div>
+    <div class="faq-item">
+      <button type="button" class="faq-question" aria-expanded="false">
+        What are your clinic hours?
+        <span class="faq-toggle">+</span>
+      </button>
+      <div class="faq-answer-wrap"><div class="faq-answer-inner"><div class="faq-answer">We are open Monday through Saturday, 10:00 AM to 7:00 PM (closed Sundays). Emergency calls are accepted 24/7.</div></div></div>
+    </div>
+    <div class="faq-item">
+      <button type="button" class="faq-question" aria-expanded="false">
+        How do I book an appointment?
+        <span class="faq-toggle">+</span>
+      </button>
+      <div class="faq-answer-wrap"><div class="faq-answer-inner"><div class="faq-answer">Click "Book Appointment" right on this page to pick your service and preferred time slot, or call/WhatsApp us at +91 8340564409.</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- Appointment CTA -->
+<section class="appointment-section" id="appointment">
+  <div class="appointment-inner">
+    <div class="section-eyebrow reveal" style="justify-content: center;">Ready to Begin?</div>
+    <h2 class="section-title reveal reveal-delay-1" style="text-align: center;">Book Your Appointment <em>Today</em></h2>
+  </div>
+  <div class="appointment-inner">
+    <div class="appointment-card reveal">
+      <h3>Transform Your Smile Today</h3>
+      <p>Schedule your visit in under 30 seconds — choose your treatment, pick a time slot between Mon–Sat (10 AM – 7 PM), and get instant WhatsApp &amp; calendar confirmation.</p>
+      <div class="appt-actions">
+        <button type="button" class="btn-white" data-open-booking>Book Online Slot</button>
+        <a href="tel:+918340564409" class="btn-outline" style="color:#fff; border-color:rgba(255,255,255,0.45); background:rgba(255,255,255,0.08);">Call +91 8340564409</a>
+        <a href="https://wa.me/918340564409?text=Hello%20I%20want%20to%20book%20a%20dental%20appointment" class="btn-whatsapp" target="_blank" rel="noopener">WhatsApp Clinic</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section class="contact-section" id="contact">
+  <div>
+    <div class="section-eyebrow reveal">Find Us</div>
+    <h2 class="section-title reveal reveal-delay-1">Visit Our <em>Clinic</em></h2>
+    <div class="contact-items">
+      <div class="contact-item reveal reveal-delay-1">
+        <div class="contact-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </div>
+        <div>
+          <div class="contact-label">Address</div>
+          <div class="contact-value">Near TOP Pundag Police Station,<br>Kathal More Road, Ranchi, Jharkhand</div>
+        </div>
+      </div>
+      <div class="contact-item reveal reveal-delay-2">
+        <div class="contact-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </div>
+        <div>
+          <div class="contact-label">Phone</div>
+          <div class="contact-value"><a href="tel:+918340564409">+91 8340564409</a></div>
+        </div>
+      </div>
+      <div class="contact-item reveal reveal-delay-3">
+        <div class="contact-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        </div>
+        <div>
+          <div class="contact-label">Hours</div>
+          <div class="contact-value">Mon – Sat &nbsp;|&nbsp; 10:00 AM – 7:00 PM</div>
+        </div>
+      </div>
+    </div>
+    <div class="timing-card reveal reveal-delay-4">
+      <h4>Clinic Schedule</h4>
+      <div class="timing-row">
+        <span class="timing-day">Monday – Saturday</span>
+        <span class="timing-time">10:00 AM – 7:00 PM</span>
+      </div>
+      <div class="timing-row">
+        <span class="timing-day">Sunday</span>
+        <span class="timing-time" style="color: var(--warm-gray);">Closed</span>
+      </div>
+      <div class="timing-row">
+        <span class="timing-day">Emergency</span>
+        <span class="timing-time">Calls Accepted 24/7</span>
+      </div>
+    </div>
+  </div>
+  <div>
+    <div class="map-embed reveal">
+      <iframe
+        src="https://maps.google.com/maps?q=Yugal's+Premier+Smile+Dental+Clinic+Ranchi&t=&z=15&ie=UTF8&iwloc=&output=embed"
+        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        title="Yugal's Premier Smile Dental Clinic Location">
+      </iframe>
+    </div>
+    <div style="text-align: center; margin-top: 1.4rem;" class="reveal">
+      <a href="https://maps.google.com/?q=Yugal's+Premier+Smile+Dental+Clinic+Ranchi" target="_blank" rel="noopener" class="btn-primary">Get Directions on Google Maps &rarr;</a>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div>
+    <div class="logo-text">Yugal's Premier Smile</div>
+    <p style="margin-top: 0.35rem; font-size: 0.8rem;">Near TOP Pundag Police Station, Kathal More Road, Ranchi</p>
+  </div>
+  <div class="footer-links">
+    <a href="#why-us">About</a>
+    <a href="#doctor">Doctor</a>
+    <a href="#services">Services</a>
+    <a href="#testimonials">Reviews</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <div style="text-align: right;">
+    <p>Mon–Sat · 10:00 AM – 7:00 PM · <a href="tel:+918340564409" style="color: var(--gold-light); text-decoration: none;">+91 8340564409</a></p>
+    <p style="margin-top: 0.35rem; font-size: 0.76rem;">© 2026 Yugal's Premier Smile Dental Clinic. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- Backdrop -->
+<div class="overlay-backdrop" id="overlay-backdrop"></div>
+
+<!-- Interactive Appointment Booking Modal -->
+<div class="modal-dialog" id="booking-modal" role="dialog" aria-modal="true" aria-labelledby="booking-title">
+  <div class="modal-header">
+    <div>
+      <h3 id="booking-title">Book Your Appointment</h3>
+      <p>Dr. Chinmoy Anand · Mon–Sat, 10:00 AM – 7:00 PM</p>
+    </div>
+    <button type="button" class="close-circle" id="close-booking" aria-label="Close booking dialog">&times;</button>
+  </div>
+
+  <form id="booking-form">
+    <div class="form-field">
+      <label for="bk-service">Select Treatment</label>
+      <select id="bk-service" required>
+        <option value="General Checkup & Cleaning">01 · General Checkup &amp; Cleaning</option>
+        <option value="Teeth Whitening">02 · Teeth Whitening</option>
+        <option value="Root Canal Treatment">03 · Root Canal Treatment</option>
+        <option value="Dental Implants">04 · Dental Implants</option>
+        <option value="Orthodontics (Braces / Aligners)">05 · Orthodontics (Braces / Aligners)</option>
+        <option value="Kids Dentistry">06 · Kids Dentistry</option>
+        <option value="Urgent Dental Pain / Emergency">Urgent Dental Pain / Emergency</option>
+      </select>
+    </div>
+
+    <div class="form-grid">
+      <div class="form-field">
+        <label for="bk-date">Preferred Date</label>
+        <input type="date" id="bk-date" required/>
+      </div>
+      <div class="form-field">
+        <label for="bk-name">Patient Full Name</label>
+        <input type="text" id="bk-name" placeholder="e.g., Rahul Kumar" required/>
+      </div>
+    </div>
+
+    <div id="sunday-warning" class="booking-note">
+      Clinic is closed on Sundays. Please pick Monday–Saturday, or call +91 8340564409 for 24/7 emergency care.
+    </div>
+
+    <div class="form-field">
+      <label>Preferred Time Window</label>
+      <div class="slot-pills" id="slot-pills">
+        <button type="button" class="slot-pill selected" data-slot="10:30 AM – 12:30 PM">Morning (10:30–12:30)</button>
+        <button type="button" class="slot-pill" data-slot="01:00 PM – 03:30 PM">Afternoon (1:00–3:30)</button>
+        <button type="button" class="slot-pill" data-slot="04:00 PM – 06:45 PM">Evening (4:00–6:45)</button>
+      </div>
+    </div>
+
+    <div class="form-grid">
+      <div class="form-field">
+        <label for="bk-phone">Phone / WhatsApp Number</label>
+        <input type="tel" id="bk-phone" placeholder="+91 98XXXXXXXX" required/>
+      </div>
+      <div class="form-field">
+        <label for="bk-lang">Preferred Language</label>
+        <select id="bk-lang">
+          <option value="English">English</option>
+          <option value="Hindi">Hindi (हिन्दी)</option>
+          <option value="Hinglish">Hinglish</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="form-field">
+      <label for="bk-notes">Symptoms or Notes (Optional)</label>
+      <textarea id="bk-notes" rows="2" placeholder="Any tooth pain, sensitivity, or questions for Dr. Anand..."></textarea>
+    </div>
+
+    <button type="submit" class="btn-primary" style="width: 100%;">Confirm &amp; Prepare WhatsApp Summary &rarr;</button>
+  </form>
+
+  <div class="booking-success" id="booking-success">
+    <h4>Your Appointment Request Is Ready!</h4>
+    <p id="booking-summary-text"></p>
+    <div class="booking-success-actions">
+      <a id="booking-wa-link" href="#" target="_blank" rel="noopener" class="btn-whatsapp">Send on WhatsApp</a>
+      <button type="button" id="download-ics-btn" class="btn-outline" style="padding: 0.75rem 1.25rem;">Download Calendar (.ics)</button>
+    </div>
+  </div>
+</div>
+
+<!-- Service Detail Slide-Over Drawer -->
+<div class="side-drawer" id="service-drawer" role="dialog" aria-modal="true" aria-labelledby="svc-drawer-title">
+  <div class="drawer-head">
+    <div>
+      <span id="svc-drawer-num" style="font-size:0.72rem;text-transform:uppercase;letter-spacing:0.12em;color:var(--teal);font-weight:600;">Treatment 01</span>
+      <h3 id="svc-drawer-title">General Dentistry</h3>
+    </div>
+    <button type="button" class="close-circle" id="close-svc-drawer" aria-label="Close service details">&times;</button>
+  </div>
+  <div class="drawer-body" id="svc-drawer-body"></div>
+  <div class="drawer-foot">
+    <div style="display:flex; gap:0.6rem;">
+      <button type="button" class="btn-primary" style="flex:1;" id="svc-book-btn">Book This Treatment</button>
+      <button type="button" class="btn-outline" style="padding:0.85rem 1.1rem;" id="svc-ask-btn">Ask AI</button>
+    </div>
+  </div>
+</div>
+
+<!-- Ask SmileAI Slide-Over Drawer -->
+<div class="side-drawer" id="ai-drawer" role="dialog" aria-modal="true" aria-labelledby="ai-drawer-title">
+  <div class="drawer-head">
+    <div class="drawer-head-title">
+      <div class="drawer-badge-icon">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l1.9 5.8a2 2 0 0 0 1.3 1.3L21 12l-5.8 1.9a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.8a2 2 0 0 0-1.3-1.3L3 12l5.8-1.9a2 2 0 0 0 1.3-1.3L12 3z"/></svg>
+      </div>
+      <div>
+        <h3 id="ai-drawer-title">Ask SmileAI</h3>
+        <span>Powered by Gemini API · English, Hindi &amp; Hinglish</span>
+      </div>
+    </div>
+    <button type="button" class="close-circle" id="close-ai-drawer" aria-label="Close SmileAI">&times;</button>
+  </div>
+
+  <div class="drawer-body">
+    <div class="ai-tabs" role="tablist">
+      <button type="button" class="ai-tab active" data-ai-mode="chat" role="tab" aria-selected="true">Ask Anything</button>
+      <button type="button" class="ai-tab" data-ai-mode="triage" role="tab" aria-selected="false">Symptom Check</button>
+    </div>
+
+    <div class="ai-status-bar">
+      <span class="ai-status-pill"><span class="ai-status-dot"></span> <span id="ai-mode-badge">Built-in Clinic Assistant</span></span>
+      <button type="button" id="ai-reset-btn" style="background:none;border:none;color:var(--teal);font-size:0.74rem;font-weight:600;cursor:pointer;">New Chat</button>
+    </div>
+
+    <div class="ai-chips" id="ai-chips"></div>
+    <div class="ai-messages" id="ai-messages"></div>
+  </div>
+
+  <div class="drawer-foot">
+    <form class="ai-input-row" id="ai-form">
+      <input type="text" id="ai-input" placeholder="Ask about pain, root canal, whitening, hours..." autocomplete="off" required/>
+      <button type="submit" class="ai-send-btn" aria-label="Send message">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+      </button>
+    </form>
+    <div class="ai-disclaimer">Educational clinic guidance only — not a substitute for an in-person dental exam.</div>
+  </div>
+</div>
+
+<script>
+// ─── CONFIGURATION (ADD YOUR DEPLOYED CLOUDFLARE WORKER URL HERE) ───
+const SMILE_AI_CONFIG = {
+  // After deploying worker/worker.js on Cloudflare Workers, paste your URL below, e.g.:
+  // endpoint: "https://yugals-smile-ai.your-subdomain.workers.dev",
+  endpoint: "",
+  // Optional: Formspree / Google Apps Script URL if you also want silent form logging
+  bookingWebhook: ""
+};
+
+// ─── CURSOR (DESKTOP) ───
+const cursor = document.getElementById('cursor');
+const ring = document.getElementById('cursor-ring');
+if (window.matchMedia('(hover: hover) and (pointer: fine)').matches && cursor && ring) {
+  let mx = -40, my = -40, rx = -40, ry = -40;
+  document.addEventListener('mousemove', e => {
+    mx = e.clientX; my = e.clientY;
+    cursor.style.left = (mx - 5) + 'px';
+    cursor.style.top = (my - 5) + 'px';
+  });
+  (function animateRing() {
+    rx += (mx - rx - 17) * 0.16;
+    ry += (my - ry - 17) * 0.16;
+    ring.style.left = rx + 'px';
+    ring.style.top = ry + 'px';
+    requestAnimationFrame(animateRing);
+  })();
+  document.querySelectorAll('a, button, .service-card, .why-card').forEach(el => {
+    el.addEventListener('mouseenter', () => { cursor.classList.add('active'); ring.classList.add('active'); });
+    el.addEventListener('mouseleave', () => { cursor.classList.remove('active'); ring.classList.remove('active'); });
+  });
+}
+
+// ─── SCROLL PROGRESS & NAV ───
+const navEl = document.getElementById('navbar');
+const progressBar = document.getElementById('progress-bar');
+window.addEventListener('scroll', () => {
+  const scroll = window.scrollY;
+  const height = Math.max(document.documentElement.scrollHeight - window.innerHeight, 1);
+  progressBar.style.width = Math.min((scroll / height) * 100, 100) + '%';
+  navEl.classList.toggle('scrolled', scroll > 40);
+}, { passive: true });
+
+// ─── REVEAL ON SCROLL ───
+const revealObserver = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      revealObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
+document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+// ─── ANIMATED KPI COUNTERS ───
+function animateCounter(el) {
+  const target = parseInt(el.dataset.count, 10);
+  const suffix = el.dataset.suffix || '';
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    el.textContent = target + suffix;
+    return;
+  }
+  const duration = 1100;
+  const start = performance.now();
+  function tick(now) {
+    const progress = Math.min((now - start) / duration, 1);
+    const eased = 1 - Math.pow(1 - progress, 3);
+    const val = Math.round(eased * target);
+    el.textContent = val + suffix;
+    if (progress < 1) requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+}
+const statsEl = document.querySelector('.hero-stats');
+if (statsEl) {
+  const statsObs = new IntersectionObserver(entries => {
+    if (entries[0].isIntersecting) {
+      document.querySelectorAll('[data-count]').forEach(animateCounter);
+      statsObs.disconnect();
+    }
+  }, { threshold: 0.4 });
+  statsObs.observe(statsEl);
+}
+
+// ─── FAQ ACCORDION ───
+document.querySelectorAll('.faq-item').forEach(item => {
+  const btn = item.querySelector('.faq-question');
+  btn.addEventListener('click', () => {
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(other => {
+      other.classList.remove('open');
+      other.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+    });
+    if (!isOpen) {
+      item.classList.add('open');
+      btn.setAttribute('aria-expanded', 'true');
+    }
+  });
+});
+
+// ─── MOBILE DRAWER MENU ───
+const mobileMenu = document.getElementById('mobile-menu');
+const mobileOpenBtn = document.getElementById('mobile-menu-open');
+const mobileCloseBtn = document.getElementById('mobile-menu-close');
+function setMobileMenu(open) {
+  mobileMenu.classList.toggle('open', open);
+  mobileMenu.setAttribute('aria-hidden', String(!open));
+  mobileOpenBtn.setAttribute('aria-expanded', String(open));
+}
+mobileOpenBtn.addEventListener('click', () => setMobileMenu(true));
+mobileCloseBtn.addEventListener('click', () => setMobileMenu(false));
+document.querySelectorAll('.mobile-nav-link').forEach(a => a.addEventListener('click', () => setMobileMenu(false)));
+
+// ─── MODAL & DRAWER COORDINATOR ───
+const backdrop = document.getElementById('overlay-backdrop');
+const bookingModal = document.getElementById('booking-modal');
+const svcDrawer = document.getElementById('service-drawer');
+const aiDrawer = document.getElementById('ai-drawer');
+
+function closeAllOverlays() {
+  bookingModal.classList.remove('open');
+  svcDrawer.classList.remove('open');
+  aiDrawer.classList.remove('open');
+  backdrop.classList.remove('open');
+}
+backdrop.addEventListener('click', closeAllOverlays);
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeAllOverlays(); });
+
+// ─── SERVICE DETAILS DATA & DRAWER ───
+const SERVICES_DATA = {
+  general: {
+    num: 'Treatment 01',
+    title: 'General Dentistry',
+    bookingValue: 'General Checkup & Cleaning',
+    duration: '30–45 mins',
+    visits: 'Single Visit',
+    comfort: 'Ultrasonic & Pain-Free',
+    overview: 'Routine check-ups, digital X-rays, ultrasonic scaling & polishing, and tooth-colored composite fillings to catch cavities and gum issues early.',
+    steps: [
+      'Comprehensive oral exam and digital diagnostics if needed.',
+      'Gentle ultrasonic plaque & tartar removal with polishing.',
+      'Personalized brushing, flossing, and preventive plan.'
+    ],
+    aftercare: 'Avoid very hot/cold drinks for 2 hours after deep scaling; brush twice daily with a soft-bristled brush.'
+  },
+  whitening: {
+    num: 'Treatment 02',
+    title: 'Teeth Whitening',
+    bookingValue: 'Teeth Whitening',
+    duration: '45–60 mins',
+    visits: '1–2 Sessions',
+    comfort: 'Enamel-Safe Desensitizing Gel',
+    overview: 'Clinical-grade whitening tailored to lift coffee, tea, and age-related discoloration safely without damaging enamel.',
+    steps: [
+      'Shade assessment and protective gum barrier placement.',
+      'Controlled clinical whitening gel activation.',
+      'Soothing remineralizing finish for reduced sensitivity.'
+    ],
+    aftercare: 'Follow a "white diet" (avoid coffee, tea, turmeric, and cola) for 48 hours post-treatment.'
+  },
+  rct: {
+    num: 'Treatment 03',
+    title: 'Root Canal Treatment',
+    bookingValue: 'Root Canal Treatment',
+    duration: '45–60 mins',
+    visits: '1–2 Visits',
+    comfort: 'Local Anesthesia + Rotary Files',
+    overview: 'Modern, painless root canal therapy that eliminates infection from inside the tooth pulp and preserves your natural tooth structure.',
+    steps: [
+      'Profound local numbing so you feel zero sharp pain.',
+      'Precision rotary cleaning and disinfection of root canals.',
+      'Biocompatible sealing and protective crown recommendation.'
+    ],
+    aftercare: 'Avoid chewing hard foods on the treated side until the permanent crown is placed.'
+  },
+  implants: {
+    num: 'Treatment 04',
+    title: 'Dental Implants',
+    bookingValue: 'Dental Implants',
+    duration: '60 mins placement',
+    visits: 'Staged Precision Care',
+    comfort: 'Guided Anesthesia',
+    overview: 'Titanium root replacements topped with custom ceramic crowns that look, feel, and function like natural teeth.',
+    steps: [
+      'Digital bone & bite evaluation for ideal implant positioning.',
+      'Gentle implant placement under local anesthesia.',
+      'Custom natural-shade crown placement once healed.'
+    ],
+    aftercare: 'Soft diet for the first 48–72 hours; maintain regular hygiene around the implant.'
+  },
+  ortho: {
+    num: 'Treatment 05',
+    title: 'Orthodontics',
+    bookingValue: 'Orthodontics (Braces / Aligners)',
+    duration: '30 mins consult',
+    visits: 'Monthly Follow-ups',
+    comfort: 'Low-Profile Braces / Clear Aligners',
+    overview: 'Corrects crowding, gaps, and bite misalignment using metal/ceramic braces or discreet clear aligners for teens and adults.',
+    steps: [
+      'Smile scan, bite photos, and alignment roadmap.',
+      'Custom appliance fitting with clear timeline expectations.',
+      'Scheduled progress checks and post-treatment retainers.'
+    ],
+    aftercare: 'Use interdental brushes/floss threaders around braces, and wear retainers as advised.'
+  },
+  kids: {
+    num: 'Treatment 06',
+    title: 'Kids Dentistry',
+    bookingValue: 'Kids Dentistry',
+    duration: '25–35 mins',
+    visits: 'Gentle Child-Paced',
+    comfort: 'Tell-Show-Do Approach',
+    overview: 'Fear-free pediatric dental care focused on cavity prevention, fluoride varnish, pit-and-fissure sealants, and gentle milk-tooth care.',
+    steps: [
+      'Friendly "Tell-Show-Do" introduction so kids feel safe.',
+      'Gentle check-up, cleaning, or cavity-protection sealant.',
+      'Fun brushing habits coaching for child and parents.'
+    ],
+    aftercare: 'Schedule 6-month check-ups and supervise bedtime brushing with a pea-sized amount of toothpaste.'
+  }
+};
+
+let activeServiceKey = 'general';
+function openServiceDrawer(key) {
+  const s = SERVICES_DATA[key];
+  if (!s) return;
+  activeServiceKey = key;
+  closeAllOverlays();
+  document.getElementById('svc-drawer-num').textContent = s.num;
+  document.getElementById('svc-drawer-title').textContent = s.title;
+  document.getElementById('svc-drawer-body').innerHTML = `
+    <p style="font-size:0.92rem;color:var(--charcoal);line-height:1.7;">${s.overview}</p>
+    <div class="svc-meta-row">
+      <span class="svc-meta-pill">⏱ ${s.duration}</span>
+      <span class="svc-meta-pill">📅 ${s.visits}</span>
+      <span class="svc-meta-pill">✓ ${s.comfort}</span>
+    </div>
+    <div class="svc-section-label">What Happens During Your Visit</div>
+    <ol class="svc-list">${s.steps.map(st => `<li>${st}</li>`).join('')}</ol>
+    <div class="svc-section-label">Aftercare Tip</div>
+    <p style="font-size:0.87rem;color:var(--warm-gray);line-height:1.65;background:var(--white);padding:0.9rem 1rem;border-radius:14px;border:1px solid rgba(44,44,42,0.08);">${s.aftercare}</p>
+  `;
+  svcDrawer.classList.add('open');
+  backdrop.classList.add('open');
+}
+document.querySelectorAll('.service-card[data-service]').forEach(card => {
+  card.addEventListener('click', () => openServiceDrawer(card.dataset.service));
+});
+document.getElementById('close-svc-drawer').addEventListener('click', closeAllOverlays);
+document.getElementById('svc-book-btn').addEventListener('click', () => {
+  const s = SERVICES_DATA[activeServiceKey];
+  openBookingModal({ service: s.bookingValue });
+});
+document.getElementById('svc-ask-btn').addEventListener('click', () => {
+  const s = SERVICES_DATA[activeServiceKey];
+  openAIDrawer('chat', `Tell me more about ${s.title} — is it painful and how long does recovery take?`);
+});
+
+// ─── BOOKING MODAL LOGIC ───
+const dateInput = document.getElementById('bk-date');
+const sundayWarning = document.getElementById('sunday-warning');
+const bookingForm = document.getElementById('booking-form');
+const bookingSuccess = document.getElementById('booking-success');
+let selectedSlot = '10:30 AM – 12:30 PM';
+let lastBookingData = null;
+
+// Set min date to today
+const todayStr = new Date().toISOString().split('T')[0];
+dateInput.min = todayStr;
+if (!dateInput.value) dateInput.value = todayStr;
+
+dateInput.addEventListener('change', () => {
+  const d = new Date(dateInput.value + 'T00:00:00');
+  sundayWarning.style.display = d.getDay() === 0 ? 'block' : 'none';
+});
+
+document.querySelectorAll('#slot-pills .slot-pill').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('#slot-pills .slot-pill').forEach(b => b.classList.remove('selected'));
+    btn.classList.add('selected');
+    selectedSlot = btn.dataset.slot;
+  });
+});
+
+function openBookingModal(prefill = {}) {
+  closeAllOverlays();
+  setMobileMenu(false);
+  if (prefill.service) {
+    const sel = document.getElementById('bk-service');
+    const match = Array.from(sel.options).find(o => o.value.toLowerCase().includes(prefill.service.toLowerCase()));
+    if (match) sel.value = match.value;
+  }
+  if (prefill.notes) document.getElementById('bk-notes').value = prefill.notes;
+  bookingSuccess.style.display = 'none';
+  bookingModal.classList.add('open');
+  backdrop.classList.add('open');
+}
+document.querySelectorAll('[data-open-booking]').forEach(el => {
+  el.addEventListener('click', () => openBookingModal());
+});
+document.getElementById('close-booking').addEventListener('click', closeAllOverlays);
+
+bookingForm.addEventListener('submit', async e => {
+  e.preventDefault();
+  const data = {
+    service: document.getElementById('bk-service').value,
+    date: dateInput.value,
+    slot: selectedSlot,
+    name: document.getElementById('bk-name').value.trim(),
+    phone: document.getElementById('bk-phone').value.trim(),
+    language: document.getElementById('bk-lang').value,
+    notes: document.getElementById('bk-notes').value.trim()
+  };
+  lastBookingData = data;
+
+  const waMessage = [
+    `Hello Dr. Chinmoy Anand / Yugal's Premier Smile Clinic,`,
+    `I would like to book an appointment:`,
+    `• Name: ${data.name}`,
+    `• Phone: ${data.phone}`,
+    `• Treatment: ${data.service}`,
+    `• Preferred Date: ${data.date}`,
+    `• Time Slot: ${data.slot}`,
+    `• Preferred Language: ${data.language}`,
+    data.notes ? `• Notes/Symptoms: ${data.notes}` : null
+  ].filter(Boolean).join('\n');
+
+  const waUrl = `https://wa.me/918340564409?text=${encodeURIComponent(waMessage)}`;
+  document.getElementById('booking-wa-link').href = waUrl;
+  document.getElementById('booking-summary-text').textContent =
+    `${data.name} · ${data.service} on ${data.date} (${data.slot}). Click "Send on WhatsApp" to confirm immediately with our Ranchi reception.`;
+  bookingSuccess.style.display = 'block';
+
+  if (SMILE_AI_CONFIG.bookingWebhook) {
+    try {
+      await fetch(SMILE_AI_CONFIG.bookingWebhook, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(data)
+      });
+    } catch (_) { /* non-blocking */ }
+  }
+});
+
+document.getElementById('download-ics-btn').addEventListener('click', () => {
+  if (!lastBookingData) return;
+  const dateCompact = lastBookingData.date.replace(/-/g, '');
+  const startHour = lastBookingData.slot.startsWith('10') ? '103000' : lastBookingData.slot.startsWith('01') ? '130000' : '160000';
+  const endHour = lastBookingData.slot.startsWith('10') ? '111500' : lastBookingData.slot.startsWith('01') ? '134500' : '164500';
+  const ics = [
+    'BEGIN:VCALENDAR',
+    'VERSION:2.0',
+    'PRODID:-//Yugals Premier Smile//Clinic Booking//EN',
+    'BEGIN:VEVENT',
+    `DTSTART:${dateCompact}T${startHour}`,
+    `DTEND:${dateCompact}T${endHour}`,
+    `SUMMARY:Dental Visit - ${lastBookingData.service} (Yugal's Premier Smile)`,
+    'LOCATION:Near TOP Pundag Police Station, Kathal More Road, Ranchi',
+    `DESCRIPTION:Appointment request for ${lastBookingData.name}. Phone: +91 8340564409`,
+    'END:VEVENT',
+    'END:VCALENDAR'
+  ].join('\r\n');
+  const blob = new Blob([ics], { type: 'text/calendar;charset=utf-8' });
+  const link = document.createElement('a');
+  link.href = URL.createObjectURL(blob);
+  link.download = `yugals-premier-smile-${dateCompact}.ics`;
+  link.click();
+});
+
+// ─── ASK SMILEAI (GEMINI API + BUILT-IN CLINIC FALLBACK) ───
+const aiMessagesEl = document.getElementById('ai-messages');
+const aiChipsEl = document.getElementById('ai-chips');
+const aiInputEl = document.getElementById('ai-input');
+const aiModeBadge = document.getElementById('ai-mode-badge');
+
+let currentAIMode = 'chat';
+let previousInteractionId = null;
+
+const CHAT_CHIPS = [
+  'Does a root canal hurt?',
+  'Clinic timings & Ranchi address?',
+  'Do you treat young kids?',
+  'Teeth whitening care tips?'
+];
+const TRIAGE_CHIPS = [
+  'Sharp pain with cold water for 2 days',
+  'Yellow / coffee-stained teeth',
+  'Swollen gums and throbbing pain',
+  'Missing back tooth replacement'
+];
+
+function renderAIChips() {
+  const chips = currentAIMode === 'chat' ? CHAT_CHIPS : TRIAGE_CHIPS;
+  aiChipsEl.innerHTML = chips.map(c => `<button type="button" class="ai-chip">${c}</button>`).join('');
+  aiChipsEl.querySelectorAll('.ai-chip').forEach(btn => {
+    btn.addEventListener('click', () => submitAIMessage(btn.textContent));
+  });
+}
+
+function addAIMessage(role, text, triageData = null) {
+  const div = document.createElement('div');
+  div.className = `ai-msg ${role}`;
+  div.textContent = text;
+  if (triageData) {
+    const urgClass = triageData.urgency === 'urgent' ? 'urgency-urgent'
+      : triageData.urgency === 'soon' ? 'urgency-soon' : 'urgency-routine';
+    const urgLabel = triageData.urgency === 'urgent' ? 'Urgent — Call +91 8340564409'
+      : triageData.urgency === 'soon' ? 'Priority — Book Within 24–48h' : 'Routine Consultation';
+    const card = document.createElement('div');
+    card.className = 'triage-card';
+    card.innerHTML = `
+      <span class="triage-urgency ${urgClass}">${urgLabel}</span>
+      <h4>Suggested Service: ${triageData.recommendedService}</h4>
+      <p><strong>What to expect:</strong> ${triageData.whatToExpect}</p>
+      <p><strong>Quick care tip:</strong> ${triageData.careTip}</p>
+      <button type="button" class="btn-primary" style="width:100%; padding:0.72rem 1rem; font-size:0.8rem;">Book ${triageData.recommendedService} &rarr;</button>
+    `;
+    card.querySelector('button').addEventListener('click', () => {
+      openBookingModal({
+        service: triageData.recommendedService,
+        notes: triageData.bookingSummary || ''
+      });
+    });
+    div.appendChild(card);
+  }
+  aiMessagesEl.appendChild(div);
+  aiMessagesEl.scrollTop = aiMessagesEl.scrollHeight;
+}
+
+function resetAIConversation() {
+  previousInteractionId = null;
+  aiMessagesEl.innerHTML = '';
+  aiModeBadge.textContent = SMILE_AI_CONFIG.endpoint
+    ? 'Gemini 4 Hydrogen · Live'
+    : 'Built-in Clinic Assistant';
+  if (currentAIMode === 'chat') {
+    addAIMessage('bot', "Namaste! I'm SmileAI for Yugal's Premier Smile Dental Clinic in Ranchi. Ask me anything about our treatments, painless care, Dr. Chinmoy Anand, timings, or post-visit recovery (in English, Hindi, or Hinglish).");
+  } else {
+    addAIMessage('bot', "Describe your toothache, sensitivity, or smile goal below. I'll suggest the right treatment at our clinic, share a safe comfort tip, and pre-fill your appointment.");
+  }
+  renderAIChips();
+}
+
+function localFallbackReply(query, mode) {
+  const q = query.toLowerCase();
+  if (mode === 'triage') {
+    if (q.includes('swollen') || q.includes('throbbing') || q.includes('severe') || q.includes('bleeding')) {
+      return {
+        reply: 'Swelling or throbbing pain should be checked promptly by Dr. Chinmoy Anand so infection does not spread.',
+        triage: {
+          recommendedService: 'Urgent Dental Pain / Emergency',
+          urgency: 'urgent',
+          whatToExpect: 'A focused exam and digital X-ray to relieve pain quickly and start targeted treatment.',
+          careTip: 'Rinse gently with lukewarm salt water. Avoid placing aspirin directly on the gum or applying heat.',
+          bookingSummary: `Triage note: ${query}`
+        }
+      };
+    }
+    if (q.includes('cold') || q.includes('sensitivity') || q.includes('toothache') || q.includes('cavity') || q.includes('pain')) {
+      return {
+        reply: 'Sensitivity to cold or chewing pain often points to deep decay or nerve irritation that may need a filling or painless root canal.',
+        triage: {
+          recommendedService: 'Root Canal Treatment',
+          urgency: 'soon',
+          whatToExpect: 'Digital X-ray + gentle assessment to check whether a simple filling or painless rotary RCT will save the tooth.',
+          careTip: 'Chew on the opposite side and avoid ice-cold or very sugary drinks until your visit.',
+          bookingSummary: `Triage note: ${query}`
+        }
+      };
+    }
+    if (q.includes('yellow') || q.includes('stain') || q.includes('white') || q.includes('smile')) {
+      return {
+        reply: 'Surface and deep coffee/tea stains respond very well to scaling paired with professional teeth whitening.',
+        triage: {
+          recommendedService: 'Teeth Whitening',
+          urgency: 'routine',
+          whatToExpect: 'A 45–60 min enamel-safe shade check and brightening session with desensitizing protection.',
+          careTip: 'Rinse with water after tea or coffee to minimize new surface staining.',
+          bookingSummary: `Triage note: ${query}`
+        }
+      };
+    }
+    if (q.includes('missing') || q.includes('implant') || q.includes('gap')) {
+      return {
+        recommendedService: 'Dental Implants',
+        reply: 'A missing tooth can be permanently restored with a dental implant so neighboring teeth do not shift.',
+        triage: {
+          recommendedService: 'Dental Implants',
+          urgency: 'routine',
+          whatToExpect: 'Bone & bite assessment with Dr. Anand to plan a natural-looking permanent replacement.',
+          careTip: 'Keep the gap clean with gentle brushing after meals.',
+          bookingSummary: `Triage note: ${query}`
+        }
+      };
+    }
+    return {
+      reply: 'A comprehensive check-up with Dr. Chinmoy Anand is the best starting point to examine your teeth and recommend a tailored plan.',
+      triage: {
+        recommendedService: 'General Checkup & Cleaning',
+        urgency: 'routine',
+        whatToExpect: '30-minute consultation, digital diagnostics if required, and a clear treatment roadmap.',
+        careTip: 'Brush gently twice daily with fluoride toothpaste and note any triggers before your visit.',
+        bookingSummary: `Triage note: ${query}`
+      }
+    };
+  }
+
+  // Chat mode local answers
+  if (q.includes('pain') || q.includes('hurt') || q.includes('root canal') || q.includes('rct')) {
+    return { reply: 'Root canal treatments and dental procedures at Yugal\'s Premier Smile are performed under effective local anesthesia using modern rotary techniques, so you stay comfortable and pain-free. Most RCTs take 1–2 gentle visits of 45–60 minutes.' };
+  }
+  if (q.includes('timing') || q.includes('hour') || q.includes('open') || q.includes('sunday') || q.includes('address') || q.includes('where') || q.includes('location')) {
+    return { reply: 'We are located near TOP Pundag Police Station, Kathal More Road, Ranchi. Clinic hours are Monday–Saturday, 10:00 AM to 7:00 PM (closed Sundays). Emergency calls are accepted 24/7 at +91 8340564409.' };
+  }
+  if (q.includes('kid') || q.includes('child') || q.includes('pediatric')) {
+    return { reply: 'Yes! Dr. Chinmoy Anand provides Kids Dentistry using a calm "Tell-Show-Do" approach, gentle cleanings, fluoride protection, and cavity care designed for children.' };
+  }
+  if (q.includes('whiten') || q.includes('bleach') || q.includes('stain')) {
+    return { reply: 'Our enamel-safe Teeth Whitening takes about 45–60 minutes in 1–2 sessions. Afterward, avoiding dark beverages (tea, coffee) and turmeric for 48 hours keeps your smile bright longer.' };
+  }
+  if (q.includes('doctor') || q.includes('anand') || q.includes('chinmoy')) {
+    return { reply: 'Dr. Chinmoy Anand (BDS — ABSMIDS, Mangalore; clinical experience at Samara, Russia) specializes in Cosmetic & Restorative Dentistry, painless root canals, implants, and kids care.' };
+  }
+  return { reply: 'Thank you for asking! We offer General Dentistry, Teeth Whitening, Painless Root Canal, Dental Implants, Orthodontics, and Kids Dentistry (Mon–Sat, 10 AM–7 PM in Ranchi). Connect the Gemini Worker endpoint in SMILE_AI_CONFIG for full conversational AI, or click "Book Online Slot" / call +91 8340564409.' };
+}
+
+async function submitAIMessage(text) {
+  const clean = text.trim();
+  if (!clean) return;
+  addAIMessage('user', clean);
+  aiInputEl.value = '';
+
+  const thinkingEl = document.createElement('div');
+  thinkingEl.className = 'ai-msg bot';
+  thinkingEl.textContent = 'SmileAI is thinking...';
+  aiMessagesEl.appendChild(thinkingEl);
+  aiMessagesEl.scrollTop = aiMessagesEl.scrollHeight;
+
+  try {
+    let result;
+    if (SMILE_AI_CONFIG.endpoint) {
+      const res = await fetch(SMILE_AI_CONFIG.endpoint, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          mode: currentAIMode,
+          message: clean,
+          previousInteractionId
+        })
+      });
+      if (!res.ok) throw new Error('API request failed');
+      result = await res.json();
+      if (result.interactionId) previousInteractionId = result.interactionId;
+    } else {
+      await new Promise(r => setTimeout(r, 380));
+      result = localFallbackReply(clean, currentAIMode);
+    }
+    thinkingEl.remove();
+    addAIMessage('bot', result.reply, result.triage || null);
+  } catch (err) {
+    thinkingEl.remove();
+    const fallback = localFallbackReply(clean, currentAIMode);
+    addAIMessage('bot', fallback.reply, fallback.triage || null);
+  }
+}
+
+function openAIDrawer(mode = 'chat', autoPrompt = '') {
+  closeAllOverlays();
+  setMobileMenu(false);
+  currentAIMode = mode;
+  document.querySelectorAll('.ai-tab').forEach(t => {
+    const active = t.dataset.aiMode === mode;
+    t.classList.toggle('active', active);
+    t.setAttribute('aria-selected', String(active));
+  });
+  resetAIConversation();
+  aiDrawer.classList.add('open');
+  backdrop.classList.add('open');
+  if (autoPrompt) submitAIMessage(autoPrompt);
+  setTimeout(() => aiInputEl.focus(), 200);
+}
+
+document.getElementById('open-ai-btn').addEventListener('click', () => openAIDrawer('chat'));
+document.querySelectorAll('[data-open-ai]').forEach(el => el.addEventListener('click', () => openAIDrawer('chat')));
+document.querySelectorAll('[data-open-ai-triage]').forEach(el => el.addEventListener('click', () => openAIDrawer('triage')));
+document.getElementById('close-ai-drawer').addEventListener('click', closeAllOverlays);
+document.getElementById('ai-reset-btn').addEventListener('click', resetAIConversation);
+
+document.querySelectorAll('.ai-tab').forEach(tab => {
+  tab.addEventListener('click', () => {
+    currentAIMode = tab.dataset.aiMode;
+    document.querySelectorAll('.ai-tab').forEach(t => {
+      const active = t === tab;
+      t.classList.toggle('active', active);
+      t.setAttribute('aria-selected', String(active));
+    });
+    resetAIConversation();
+  });
+});
+
+document.getElementById('ai-form').addEventListener('submit', e => {
+  e.preventDefault();
+  submitAIMessage(aiInputEl.value);
+});
+
+// ─── DARK MODE SLIDER TOGGLE ───
+const themeToggleBtn = document.getElementById('theme-toggle');
+const metaThemeColor = document.getElementById('meta-theme-color');
+function applyTheme(theme) {
+  const isDark = theme === 'dark';
+  if (isDark) {
+    document.documentElement.setAttribute('data-theme', 'dark');
+  } else {
+    document.documentElement.removeAttribute('data-theme');
+  }
+  themeToggleBtn.setAttribute('aria-checked', String(isDark));
+  if (metaThemeColor) metaThemeColor.setAttribute('content', isDark ? '#101515' : '#1B6B6B');
+  try { localStorage.setItem('yps-theme', theme); } catch (_) {}
+}
+applyTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light');
+themeToggleBtn.addEventListener('click', () => {
+  const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+  applyTheme(next);
+});
+</script>
+</body>
+</html>
